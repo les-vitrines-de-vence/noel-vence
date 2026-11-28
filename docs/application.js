@@ -79,10 +79,8 @@
     const telHref=tel?'tel:'+tel.replace(/[^+0-9]/g,''):'';
     const href=siteLink(o.site);
     const name=esc(o.commerce), address=String(o.adresse||'').trim();
-    return `<article class="offer"><div class="deco" style="background-image:url('${asset('deco'+(i%3+1))}')"></div><div class="content">
-      <span class="pill">${fictif?'TEST — OFFRE FICTIVE':'OFFRE DU CALENDRIER'}</span>
-      <div class="merchant">${name}</div>
-      <div class="location">${address?esc(address):'Adresse à confirmer auprès de l’établissement'}</div>
+    return `<article class="offer"><header class="offer-heading"><div class="merchant">${name}</div>${address?`<div class="location">${esc(address)}</div>`:''}</header><div class="offer-body"><div class="deco" style="background-image:url('${asset('deco'+(i%3+1))}')"></div><div class="content">
+      ${fictif?'<span class="pill">TEST — OFFRE FICTIVE</span>':''}
       <h2>${esc(o.offre)}</h2>
       <p class="detail">${esc(o.conditions)}</p>
       ${o.code?`<p class="fine">Code : <strong>${esc(o.code)}</strong></p>`:''}
@@ -90,7 +88,7 @@
       ${href?`<a class="btn" href="${esc(href)}" target="_blank" rel="noopener noreferrer">Site du commerce</a>`:''}
       ${telHref?`<a class="btn alt" href="${esc(telHref)}">${esc(tel)}</a>`:''}</div>
       ${fictif?'<div class="fine">Aucune remise réelle. Essai du 27 novembre 2026.</div>':''}
-    </div></article>`;
+    </div></div></article>`;
   }
   function panel(title,content,canRetry=false){
     return `<div class="panel"><h2>${esc(title)}</h2><p>${esc(content)}</p>${canRetry?'<button class="btn alt" id="retry">Réessayer</button>':''}</div>`;
