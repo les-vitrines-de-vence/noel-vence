@@ -129,7 +129,7 @@
       doc.body.style.overflow='hidden';
       var calendar=el.querySelector('.christmas-offers');
       if(calendar)calendar.style.minHeight='0';
-      var height=Math.ceil(Math.max(el.scrollHeight,el.offsetHeight,doc.body.scrollHeight))+12;
+      var height=Math.ceil(Math.max(el.scrollHeight,el.offsetHeight))+6;
       if(height>0&&height<12000){
         var target=Math.max(height,250);
         if(Math.abs(frame.getBoundingClientRect().height-target)>2)frame.style.height=target+'px';
