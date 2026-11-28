@@ -295,3 +295,90 @@ html,body{min-height:100%;background:#052d23}
 
 /* Les retours à la ligne saisis avec \\n dans les offres sont affichés. */
 .christmas-offers .poster-body .offer-body .content h2{white-space:pre-line}
+
+/* Design éditorial des offres : pourcentages et montants mis en valeur. */
+.christmas-offers .poster-body .offer{
+  background:#fff7ea;
+  border-color:#d4ae68;
+  box-shadow:0 5px 16px #001d1836;
+}
+.christmas-offers .poster-body .offer-heading{
+  padding-bottom:clamp(14px,3vw,20px);
+  border-bottom:1px solid #d9c39d;
+}
+.christmas-offers .poster-body .offer-heading::after{
+  content:"";
+  display:block;
+  width:56px;
+  max-width:22%;
+  height:2px;
+  margin:14px auto -8px;
+  background:#b99659;
+  border-radius:2px;
+}
+.christmas-offers .poster-body .offer-body{
+  padding-top:clamp(20px,4.2vw,29px);
+  padding-bottom:clamp(22px,4.2vw,30px);
+}
+.christmas-offers .poster-body .offer-body .content{
+  gap:clamp(15px,3vw,20px);
+}
+.christmas-offers .poster-body .offer-body .content .offer-message{
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  gap:clamp(13px,3vw,20px);
+  margin:0 auto;
+  width:100%;
+  color:#76273c;
+  font:700 clamp(20px,4.5vw,29px)/1.35 Arial,Helvetica,sans-serif;
+  text-align:center;
+  text-wrap:pretty;
+  overflow-wrap:break-word;
+  white-space:normal;
+}
+.christmas-offers .poster-body .offer-message .offer-line{
+  display:block;
+  width:100%;
+  max-width:610px;
+  padding:0 2px;
+}
+.christmas-offers .poster-body .offer-message .offer-line+.offer-line{
+  padding-top:clamp(14px,3vw,20px);
+  border-top:1px solid #dcccb5;
+}
+.christmas-offers .poster-body .offer-message .offer-value{
+  display:inline-block;
+  margin:0 .08em;
+  color:#8e263e;
+  font-weight:850;
+  font-size:1.19em;
+  line-height:1.1;
+  letter-spacing:-.025em;
+  white-space:nowrap;
+}
+.christmas-offers .poster-body .offer-body .content p.detail{
+  max-width:590px;
+  margin:0 auto;
+  font-size:clamp(14px,3.15vw,16px);
+  color:#584a3c;
+  line-height:1.5;
+}
+.christmas-offers .poster-body .offer-body .content .actions{
+  margin-top:0;
+}
+@media(max-width:420px){
+  .christmas-offers .poster-body .offer-heading::after{margin:11px auto -6px}
+  .christmas-offers .poster-body .offer-body{padding:17px 14px 22px}
+  .christmas-offers .poster-body .offer-body .content .offer-message{
+    font-size:clamp(19px,5.2vw,23px);
+    gap:14px;
+    line-height:1.35
+  }
+  .christmas-offers .poster-body .offer-message .offer-line+.offer-line{
+    padding-top:14px
+  }
+  .christmas-offers .poster-body .offer-body .content p.detail{
+    font-size:clamp(13px,3.7vw,15px)
+  }
+}
