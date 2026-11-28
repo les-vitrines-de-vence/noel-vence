@@ -442,3 +442,62 @@ html,body{min-height:100%;background:#052d23}
   flex:0 0 auto;
   padding-bottom:max(16px,env(safe-area-inset-bottom));
 }
+
+/* Fond des offres responsive : composition à largeur variable et pied décoré au bas de la page. */
+.christmas-offers{
+  width:100%;
+  max-width:760px;
+  min-height:100vh;
+  min-height:100svh;
+  margin-inline:auto;
+  display:flex;
+  flex-direction:column;
+  background:#043a2c;
+  overflow:hidden;
+}
+.christmas-offers .poster-head{
+  width:100%;
+  height:auto;
+  aspect-ratio:941 / 355;
+  background-image:url('assets/fond-offres.webp');
+  background-size:100% auto;
+  background-position:center top;
+  background-repeat:no-repeat;
+  flex:0 0 auto;
+}
+.christmas-offers .poster-body{
+  width:100%;
+  min-width:0;
+  flex:1 1 auto;
+  display:flex;
+  flex-direction:column;
+  background:linear-gradient(180deg,#043a2c 0%,#06402f 48%,#043a2c 100%);
+}
+.christmas-offers .poster-body .offers{
+  width:100%;
+  min-width:0;
+}
+.christmas-offers .poster-foot{
+  width:100%;
+  height:auto;
+  aspect-ratio:941 / 260;
+  background-image:url('assets/fond-offres.webp');
+  background-size:100% auto;
+  background-position:center bottom;
+  background-repeat:no-repeat;
+  flex:0 0 auto;
+}
+.christmas-offers>.navigation{
+  flex:0 0 auto;
+  width:100%;
+  padding-bottom:max(16px,env(safe-area-inset-bottom));
+}
+@media(max-width:420px){
+  .christmas-offers .poster-head,
+  .christmas-offers .poster-foot{background-size:100% auto}
+  .christmas-offers .poster-date{
+    font-size:clamp(11px,3.1vw,15px);
+    line-height:1.15;
+    overflow-wrap:break-word;
+  }
+}
