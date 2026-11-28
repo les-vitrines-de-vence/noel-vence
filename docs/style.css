@@ -176,3 +176,119 @@ html,body{min-height:100%;background:#052d23}
   aspect-ratio:941 / 260;
   background-position:center bottom;
 }
+
+
+/* Harmonisation générale après contrôle visuel des 25 journées — 28 novembre 2026.
+   Respect des images d'origine, aucune modification des offres ni de l'accueil. */
+.christmas-offers{max-width:760px;margin:0 auto;background:#043a2c}
+.christmas-offers .poster-head{
+  width:100%;
+  aspect-ratio:941 / 355;
+  background-color:#043a2c;
+  background-image:url('assets/fond-offres.webp');
+  background-size:100% auto;
+  background-position:center top;
+  background-repeat:no-repeat
+}
+.christmas-offers .poster-date{
+  top:75.6%;height:15.4%;left:18%;right:18%;
+  display:flex;align-items:center;justify-content:center;
+  font:700 clamp(12px,3.2vw,22px)/1.12 Arial,Helvetica,sans-serif;
+  color:#654018;text-align:center;text-transform:capitalize
+}
+.christmas-offers .poster-body{padding:0 12px;background:#043a2c}
+.christmas-offers .poster-body .offers{background:transparent;padding:0 8px}
+.christmas-offers .poster-body .offer{
+  display:block;min-height:0;max-width:715px;
+  margin:0 auto 16px;
+  overflow:hidden;
+  border:2px solid #d5af69;border-radius:17px;
+  background:#fff4e4;color:#302b25;
+  box-shadow:0 4px 13px #001f1844
+}
+.christmas-offers .poster-body .offer-heading{
+  background:transparent;
+  border-bottom:1px solid #d9c7a9;
+  padding:17px 18px 12px;
+  text-align:center
+}
+.christmas-offers .poster-body .offer-heading .merchant{
+  font:800 clamp(23px,5.7vw,36px)/1.14 Arial,Helvetica,sans-serif;
+  color:#07382c;text-align:center;
+  text-transform:uppercase;letter-spacing:.006em;
+  text-wrap:balance;overflow-wrap:break-word
+}
+.christmas-offers .poster-body .offer-heading .merchant.merchant--long{
+  font-size:clamp(21px,4.7vw,30px)
+}
+.christmas-offers .poster-body .offer-heading .merchant.merchant--very-long{
+  font-size:clamp(19px,4vw,26px);line-height:1.18;letter-spacing:0
+}
+.christmas-offers .poster-body .offer-heading .location{
+  display:block;margin:8px auto 0;max-width:none;
+  color:#4b4034;text-align:center;
+  font:500 clamp(13px,3.15vw,16px)/1.4 Arial,Helvetica,sans-serif
+}
+.christmas-offers .poster-body .offer-body{
+  position:relative;display:block;min-height:0;
+  padding:18px 22px 22px
+}
+.christmas-offers .poster-body .offer-body .deco{display:none!important}
+.christmas-offers .poster-body .offer-body .content{
+  display:flex;flex-direction:column;gap:12px;
+  justify-content:flex-start;align-items:stretch;
+  padding:0;max-width:590px;margin:0 auto;
+  text-align:center;overflow-wrap:anywhere
+}
+.christmas-offers .poster-body .offer-body .content h2{
+  margin:0;color:#792137;
+  font:700 clamp(21px,4.95vw,31px)/1.25 Arial,Helvetica,sans-serif;
+  text-align:center;overflow-wrap:break-word;text-wrap:pretty
+}
+.christmas-offers .poster-body .offer-body .content p.detail{
+  margin:0 auto;max-width:96%;color:#514436;
+  font:400 clamp(15px,3.45vw,18px)/1.5 Arial,Helvetica,sans-serif;
+  text-align:center;text-wrap:pretty
+}
+.christmas-offers .poster-body .offer-body .content .fine{
+  font-size:clamp(13px,2.95vw,16px);line-height:1.45
+}
+.christmas-offers .poster-body .offer-body .content .actions{
+  justify-content:center;gap:9px;margin:3px 0 0
+}
+.christmas-offers .poster-body .offer-body .content .actions .btn{
+  min-height:43px;padding:11px 14px
+}
+.christmas-offers .poster-body .notice{
+  max-width:94%;margin:2px auto 0;padding:9px 8px 12px;
+  color:#e9dec3;background:transparent;
+  font:400 clamp(12px,2.7vw,15px)/1.5 Arial,Helvetica,sans-serif;
+  text-align:center
+}
+.christmas-offers .poster-foot{
+  width:100%;
+  aspect-ratio:941 / 260;
+  background-color:#043a2c;
+  background-image:url('assets/fond-offres.webp');
+  background-size:100% auto;
+  background-position:center bottom;
+  background-repeat:no-repeat
+}
+.christmas-offers>.navigation{
+  background:#043a2c;display:flex;justify-content:center;
+  flex-wrap:wrap;gap:9px;padding:0 12px 16px
+}
+@media(max-width:420px){
+  .christmas-offers .poster-body{padding:0 5px}
+  .christmas-offers .poster-body .offers{padding:0 5px}
+  .christmas-offers .poster-body .offer{margin-bottom:12px}
+  .christmas-offers .poster-body .offer-heading{padding:13px 12px 11px}
+  .christmas-offers .poster-body .offer-heading .merchant{font-size:clamp(21px,6vw,26px)}
+  .christmas-offers .poster-body .offer-heading .merchant.merchant--long{font-size:clamp(19px,5.15vw,23px)}
+  .christmas-offers .poster-body .offer-heading .merchant.merchant--very-long{font-size:clamp(18px,4.75vw,21px)}
+  .christmas-offers .poster-body .offer-body{padding:14px 15px 18px}
+  .christmas-offers .poster-body .offer-body .content{gap:11px}
+  .christmas-offers .poster-body .offer-body .content h2{font-size:clamp(20px,5.3vw,24px)}
+  .christmas-offers .poster-body .offer-body .content p.detail{font-size:clamp(14px,3.85vw,16px)}
+  .christmas-offers .poster-date{font-size:clamp(12px,3vw,15px)}
+}
