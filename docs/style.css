@@ -420,3 +420,25 @@ html,body{min-height:100%;background:#052d23}
  .christmas-offers .teaser-offers .offer-message{font-size:clamp(25px,7vw,29px)}
  .christmas-offers .offer-body .content p.detail{font-size:14px}
 }
+
+/* Pied de page ancré au bas de l'écran, sans déformer les décors de Noël. */
+.christmas-offers{
+  min-height:100vh;
+  min-height:100svh;
+  display:flex;
+  flex-direction:column;
+}
+.christmas-offers .poster-head,
+.christmas-offers .poster-foot{
+  flex:0 0 auto;
+}
+.christmas-offers .poster-body{
+  flex:1 0 auto;
+  display:flex;
+  flex-direction:column;
+  justify-content:flex-start;
+}
+.christmas-offers>.navigation{
+  flex:0 0 auto;
+  padding-bottom:max(16px,env(safe-area-inset-bottom));
+}
