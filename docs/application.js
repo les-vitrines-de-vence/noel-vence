@@ -1,23 +1,149 @@
-(()=>{'use strict';
-const root=document.getElementById('application'),base=new URL('./',document.currentScript.src),img=n=>new URL('assets/'+n+'.webp',base).href;
-const MODE='test';const qs=new URLSearchParams(location.search);
-const preview=qs.get('apercu')==='1'&&/^2026-\d{2}-\d{2}$/.test(qs.get('date')||'');
-const current=()=>{let parts=new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Paris',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(new Date());let o=Object.fromEntries(parts.map(p=>[p.type,p.value]));return `${o.year}-${o.month}-${o.day}`};
-const today=preview?qs.get('date'):current();let view=(location.hash==='#offres'?'offres':location.hash==='#qr'?'qr':'accueil');
-const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const demo=(n,d)=>({merchant:['La Boutique des Étoiles','L’Atelier du Sapin','La Maison des Lumières'][n%3],addr:'Vence — Commerce fictif',title:['Surprise de Noël','Cadeau à découvrir','Magie des fêtes'][n%3],detail:'Démonstration du calendrier. Aucun avantage commercial réel.',code:'DEMO'+d.replaceAll('-','')+(n+1),fictif:true});
-const btb={merchant:'Papeterie Multi-Services',addr:'11 avenue Marcellin Maurel, 06140 Vence',title:'Noël en avance : –50 %',detail:'Réduction sur l’ensemble de la prestation proposée au devis, réservée aux membres BtB après vérification de leur adhésion. Demande de devis au plus tard le 31 décembre 2026. Non cumulable avec d’autres promotions.',email:'papeterie.multiservices@yahoo.fr',fictif:false};
-function getOffers(d){if(MODE==='btb'){if(d==='2026-10-23')return [btb];if(d==='2026-10-22')return [demo(0,d)];if(d==='2026-10-24')return [demo(0,d),demo(1,d)];if(d==='2026-10-25')return [demo(0,d),demo(1,d),demo(2,d)];return []}
-if(d<'2026-11-01'||d>'2026-11-25')return [];let day=Number(d.slice(-2));let count=(day-1)%3+1;return Array.from({length:count},(_,i)=>demo(i,d));}
-function nav(v){view=v;history.replaceState(null,'',location.pathname+location.search+'#'+v);render();window.scrollTo(0,0)}
-function buttonCard(o,i){const subj='Demande de devis – Noël en avance – Offre BtB –50 %';const body='Bonjour,\n\nJe suis membre BtB et souhaite demander un devis pour la création de mon site internet dans le cadre de l’offre « Noël en avance ».\n\nEntreprise : \nNom : \nTéléphone : \nProjet : \n\nMerci.';
-const mail=o.email?'mailto:'+o.email+'?subject='+encodeURIComponent(subj)+'&body='+encodeURIComponent(body):'';
-return `<article class="offer"><div class="deco" style="background-image:url('${img('deco'+(i%3+1))}')"></div><div class="content"><span class="pill">${o.fictif?'DÉMONSTRATION – OFFRE FICTIVE':'OFFRE RÉELLE – RÉSERVÉE AUX MEMBRES BtB'}</span><div class="merchant">${esc(o.merchant)}</div><div class="location">${esc(o.addr)}</div><h2>${esc(o.title)}</h2><p>${esc(o.detail)}</p><div class="actions">${mail?`<a class="btn" href="${esc(mail)}">Demander mon devis</a>`:`<button class="btn alt copy" data-code="${esc(o.code)}">Copier le code fictif</button>`}</div><div class="fine">${o.fictif?'Code fictif : '+esc(o.code)+' — inutilisable en magasin.':'Offre valable sur demande de devis reçue jusqu’au 31/12/2026 inclus.'}</div></div></article>`}
-function render(){if(MODE==='test'&&today==='2026-12-25'){root.innerHTML=`<div class="app"><div class="full-image"><img src="${img('noel')}" alt="Joyeux Noël à vous !"></div></div>`;return}
-if(view==='accueil'){root.innerHTML=`<div class="app"><div class="full-image"><img src="${img('accueil')}" alt="Les Vitrines de Vence – Noël vous réserve des surprises"><button class="overlay-button" id="go" aria-label="Voir les offres du jour"></button></div><div class="mode-caption">${MODE==='btb'?'Présentation privée BtB – 22 au 25 octobre 2026':'JEU-TEST – 1er au 25 novembre 2026 · Toutes les offres sont fictives'}</div></div>`;document.getElementById('go').onclick=()=>nav('offres');return}
-if(view==='qr'){root.innerHTML=`<div class="app"><div class="qr-image"><img src="${img('qr')}" alt="Un QR, un rendez-vous chaque jour"></div><div class="mode-caption">${MODE==='btb'?'Démonstration BtB – QR distinct du jeu des commerçants':'Jeu-test du 1er au 25 novembre – offres fictives'}</div><div class="qr-nav"><button class="btn" id="back">Retour aux offres</button><button class="btn" id="home">Accueil</button></div></div>`;document.getElementById('back').onclick=()=>nav('offres');document.getElementById('home').onclick=()=>nav('accueil');return}
-const offers=getOffers(today);let label=new Intl.DateTimeFormat('fr-FR',{dateStyle:'full',timeZone:'Europe/Paris'}).format(new Date(today+'T12:00:00Z'));
-let heading=`<header class="graphic-heading"><img src="${img('entete-offres')}" alt="Vos offres du jour"><div class="graphic-date">${esc(label)}</div></header>`;
-const empty=MODE==='btb'?`<div class="panel"><h2>Présentation BtB</h2><p>L’opération de démonstration se déroule du 22 au 25 octobre 2026.</p><p>La remise réservée aux membres BtB reste accessible sur demande de devis jusqu’au 31 décembre 2026.</p><a class="btn" href="mailto:papeterie.multiservices@yahoo.fr?subject=Demande%20de%20devis%20BtB">Demander mon devis</a></div>`:`<div class="panel"><h2>Jeu-test des Vitrines de Vence</h2><p>Du 1er au 25 novembre 2026, une à trois offres fictives sont présentées chaque jour.</p><p>Aucune promotion réelle n’est proposée pendant ce test.</p></div>`;
-root.innerHTML=`<div class="app screen">${heading}${offers.length?`<section class="offers offers-count-${offers.length}">${offers.map(buttonCard).join('')}</section><p class="notice">${MODE==='btb'&&today==='2026-10-23'?'Offre BtB : demande de devis jusqu’au 31 décembre 2026, sous réserve de vérification de l’adhésion.':'Les offres affichées sont fictives et présentées pour démonstration uniquement.'}</p>`:empty}<div class="navigation"><button class="btn alt" id="home">Accueil</button><button class="btn" id="info">Comment ça marche ?</button></div><footer class="graphic-footer"><img src="${img('pied-offres')}" alt="Papeterie Multi-Services – Vence"></footer></div>`;
-document.getElementById('home').onclick=()=>nav('accueil');document.getElementById('info').onclick=()=>nav('qr');root.querySelectorAll('.copy').forEach(b=>b.onclick=async()=>{try{await navigator.clipboard.writeText(b.dataset.code);b.textContent='Code fictif copié'}catch(e){window.prompt('Copier le code fictif :',b.dataset.code)}})}render();})();
+/* Calendrier de Noël 2026 – Les Vitrines de Vence.
+ * La date publique est obtenue à partir de l'en-tête Date du serveur GitHub Pages.
+ * Aperçu réservé aux offres fictives du 27 novembre ; les offres de décembre
+ * proviennent uniquement du fichier offres-2026.json.
+ */
+(()=>{
+  'use strict';
+  const root=document.getElementById('application');
+  const base=new URL('./',document.currentScript.src);
+  const asset=name=>new URL('assets/'+name+'.webp',base).href;
+  const params=new URLSearchParams(location.search);
+  const preview=params.get('apercu')==='1'&&params.get('date')==='2026-11-27'&&['1','2'].includes(params.get('essai'));
+  const nPreview=preview?Number(params.get('essai')):0;
+  const dateFormatter=new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Paris',year:'numeric',month:'2-digit',day:'2-digit'});
+  const longFormatter=new Intl.DateTimeFormat('fr-FR',{dateStyle:'full',timeZone:'Europe/Paris'});
+  const parisDate=timestamp=>{
+    const p=Object.fromEntries(dateFormatter.formatToParts(new Date(timestamp)).map(t=>[t.type,t.value]));
+    return `${p.year}-${p.month}-${p.day}`;
+  };
+  const labelDate=date=>longFormatter.format(new Date(date+'T12:00:00Z'));
+  const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;','\'':'&#39;'}[c]));
+  const demo=i=>({commerce:['La Boutique des Étoiles','L’Atelier du Sapin'][i],adresse:'Commerce fictif – Vence',offre:['Une surprise de Noël fictive','Un cadeau à découvrir (simulation)'][i],conditions:'Démonstration uniquement : aucune réduction réelle.',code:'ESSAI27'+(i+1),fictif:true});
+  let view=location.hash==='#offres'?'offres':location.hash==='#qr'?'qr':'accueil';
+  let entries=[],clock=null,loading=!preview,error='',copied='',lastRenderedDate='';
+  const currentDate=()=>preview?'2026-11-27':clock?parisDate(clock.utc+performance.now()-clock.measuredAt):null;
+  const loadTime=async()=>{
+    if(preview)return;
+    const url=new URL('index.html',base);
+    url.searchParams.set('heure',String(Date.now()));
+    const response=await fetch(url,{method:'HEAD',cache:'no-store'});
+    const serverDate=response.headers.get('Date');
+    if(!response.ok||!serverDate||!Number.isFinite(Date.parse(serverDate)))throw Error('Horloge du serveur indisponible');
+    clock={utc:Date.parse(serverDate),measuredAt:performance.now()};
+  };
+  const validateData=payload=>{
+    if(!payload||!Array.isArray(payload.offres))throw Error('Liste des offres invalide');
+    const valid=[];
+    for(const o of payload.offres){
+      if(!o||typeof o.date!=='string'||!/^2026-12-(0[1-9]|1[0-9]|2[0-4])$/.test(o.date))throw Error('Date d’offre invalide');
+      if(!['commerce','offre','conditions'].every(k=>typeof o[k]==='string'&&o[k].trim()))throw Error('Offre incomplète');
+      valid.push(o);
+    }
+    return valid;
+  };
+  async function refresh(){
+    if(preview){render();return;}
+    try{
+      const [_,response]=await Promise.all([
+        loadTime(),
+        fetch(new URL('offres-2026.json?maj='+Date.now(),base),{cache:'no-store'})
+      ]);
+      if(!response.ok)throw Error('Offres indisponibles');
+      const fresh=validateData(await response.json());
+      entries=fresh;loading=false;error='';
+    }catch(e){
+      loading=false;error='Impossible de vérifier la date et les offres pour le moment.';
+    }
+    render();
+  }
+  const offersOn=date=>preview?Array.from({length:nPreview},(_,i)=>demo(i)):
+    date>='2026-12-01'&&date<='2026-12-24'?entries.filter(o=>o.date===date):[];
+  function navigate(next){
+    view=next;
+    history.replaceState(null,'',location.pathname+location.search+'#'+next);
+    render();window.scrollTo(0,0);
+  }
+  const siteLink=raw=>{
+    if(typeof raw!=='string'||!raw.trim())return '';
+    const text=raw.replace(/^Instagram\s*:\s*/i,'').trim();
+    if(text.startsWith('@'))return 'https://www.instagram.com/'+encodeURIComponent(text.slice(1));
+    try{
+      const url=new URL(/^https?:\/\//i.test(text)?text:'https://'+text);
+      return ['http:','https:'].includes(url.protocol)?url.href:'';
+    }catch{return '';}
+  };
+  function card(o,i){
+    const fictif=!!o.fictif;
+    const tel=typeof o.telephone==='string'?o.telephone.split(/[;,]/)[0].trim():'';
+    const telHref=tel?'tel:'+tel.replace(/[^+0-9]/g,''):'';
+    const href=siteLink(o.site);
+    const name=esc(o.commerce), address=String(o.adresse||'').trim();
+    return `<article class="offer"><div class="deco" style="background-image:url('${asset('deco'+(i%3+1))}')"></div><div class="content">
+      <span class="pill">${fictif?'TEST — OFFRE FICTIVE':'OFFRE DU CALENDRIER'}</span>
+      <div class="merchant">${name}</div>
+      <div class="location">${address?esc(address):'Adresse à confirmer auprès de l’établissement'}</div>
+      <h2>${esc(o.offre)}</h2>
+      <p class="detail">${esc(o.conditions)}</p>
+      ${o.code?`<p class="fine">Code : <strong>${esc(o.code)}</strong></p>`:''}
+      <div class="actions">${o.code?`<button type="button" class="btn alt copy" data-code="${esc(o.code)}">Copier le code</button>`:''}
+      ${href?`<a class="btn" href="${esc(href)}" target="_blank" rel="noopener noreferrer">Site du commerce</a>`:''}
+      ${telHref?`<a class="btn alt" href="${esc(telHref)}">${esc(tel)}</a>`:''}</div>
+      ${fictif?'<div class="fine">Aucune remise réelle. Essai du 27 novembre 2026.</div>':''}
+    </div></article>`;
+  }
+  function panel(title,content,canRetry=false){
+    return `<div class="panel"><h2>${esc(title)}</h2><p>${esc(content)}</p>${canRetry?'<button class="btn alt" id="retry">Réessayer</button>':''}</div>`;
+  }
+  function render(){
+    const date=currentDate();
+    lastRenderedDate=date||'';
+    if(!preview&&!date){
+      root.innerHTML=`<div class="app screen">${panel(error?'Vérification temporairement indisponible':'Vérification du calendrier',error||'Chargement de la date et des offres…',!!error)}</div>`;
+      bind();return;
+    }
+    if(!preview&&date==='2026-12-25'){
+      root.innerHTML=`<div class="app"><div class="full-image"><img src="${asset('noel')}" alt="Joyeux Noël à vous ! Les commerçants de Vence vous souhaitent un merveilleux Noël."></div></div>`;
+      return;
+    }
+    if(view==='accueil'){
+      root.innerHTML=`<div class="app"><div class="full-image"><img src="${asset('accueil')}" alt="Les Vitrines de Vence : Noël vous réserve des surprises"><button class="overlay-button" id="go" aria-label="Voir les offres du jour"></button></div><div class="mode-caption">${preview?'APERÇU DU 27 NOVEMBRE 2026 — OFFRES FICTIVES':'CALENDRIER DE NOËL · DU 1er AU 25 DÉCEMBRE 2026'}</div></div>`;
+      bind();return;
+    }
+    if(view==='qr'){
+      root.innerHTML=`<div class="app"><div class="qr-image"><img src="${asset('qr')}" alt="Comment utiliser le QR code du calendrier"></div><div class="qr-nav"><button class="btn" id="back">Retour aux offres</button><button class="btn" id="home">Accueil</button></div></div>`;
+      bind();return;
+    }
+    const offers=offersOn(date);
+    const heading=`<header class="graphic-heading"><img src="${asset('entete-offres')}" alt="Vos offres du jour"><div class="graphic-date">${esc(labelDate(date))}</div></header>`;
+    let content;
+    if(error)content=panel('Connexion momentanément indisponible',error,true);
+    else if(preview)content=`<section class="offers offers-count-${offers.length}">${offers.map(card).join('')}</section><p class="notice">Essai fictif : aucune offre utilisable en magasin.</p>`;
+    else if(date<'2026-12-01')content=panel('Rendez-vous le 1er décembre','Les surprises des commerçants de Vence seront dévoilées chaque jour du 1er au 24 décembre. Conservez le même QR code.');
+    else if(date>'2026-12-25')content=panel('Merci pour votre participation','Le calendrier de Noël 2026 est terminé.');
+    else if(offers.length)content=`<section class="offers offers-count-${offers.length}">${offers.map(card).join('')}</section><p class="notice">Les conditions et modalités de chaque offre sont fixées par l’établissement concerné.</p>`;
+    else content=panel('Aucune offre publiée aujourd’hui','Revenez demain avec le même QR code.');
+    root.innerHTML=`<div class="app screen">${heading}${content}<div class="navigation"><button class="btn alt" id="home">Accueil</button><button class="btn" id="info">Comment ça marche ?</button></div><footer class="graphic-footer"><img src="${asset('pied-offres')}" alt="Une réalisation Papeterie Multi-Services – Vence"></footer></div>`;
+    bind();
+  }
+  function bind(){
+    const b=(id,fn)=>{const el=root.querySelector('#'+id);if(el)el.addEventListener('click',fn);};
+    b('go',()=>navigate('offres'));b('home',()=>navigate('accueil'));
+    b('info',()=>navigate('qr'));b('back',()=>navigate('offres'));
+    b('retry',()=>{loading=true;error='';void refresh();});
+    for(const button of root.querySelectorAll('.copy'))button.addEventListener('click',async()=>{
+      const value=button.dataset.code;
+      try{await navigator.clipboard.writeText(value);button.textContent='Code copié';}
+      catch{window.prompt('Copier ce code :',value);}
+    });
+  }
+  render();
+  void refresh();
+  // Passage de jour automatique, y compris lors du retour sur un onglet resté ouvert.
+  setInterval(()=>{if(!preview&&clock){const today=currentDate();if(today!==lastRenderedDate)render();}},1000);
+  setInterval(()=>{if(!preview)void refresh();},180000);
+  function resume(){if(!preview&&document.visibilityState==='visible')void refresh();}
+  document.addEventListener('visibilitychange',resume);
+  window.addEventListener('pageshow',resume);
+  window.addEventListener('focus',resume);
+})();
