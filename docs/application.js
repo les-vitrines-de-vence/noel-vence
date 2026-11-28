@@ -11,6 +11,12 @@
   const params=new URLSearchParams(location.search);
   const preview=params.get('apercu')==='1'&&params.get('date')==='2026-11-27'&&['1','2'].includes(params.get('essai'));
   const nPreview=preview?Number(params.get('essai')):0;
+  // Prévisualisation de contrôle : affichage à une date choisie uniquement
+  // dans le cadre embarqué de controle.html, sans changer le calendrier courant.
+  const backDate=params.get('date')||'';
+  const backPreview=params.get('mode')==='controle'
+    && window.parent!==window
+    && /^2026-12-(0[1-9]|1[0-9]|2[0-5])$/.test(backDate);
   const dateFormatter=new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Paris',year:'numeric',month:'2-digit',day:'2-digit'});
   const longFormatter=new Intl.DateTimeFormat('fr-FR',{dateStyle:'full',timeZone:'Europe/Paris'});
   const parisDate=timestamp=>{
@@ -22,9 +28,9 @@
   const demo=i=>({commerce:['La Boutique des Étoiles','L’Atelier du Sapin'][i],adresse:'Commerce fictif – Vence',offre:['Une surprise de Noël fictive','Un cadeau à découvrir (simulation)'][i],conditions:'Démonstration uniquement : aucune réduction réelle.',code:'ESSAI27'+(i+1),fictif:true});
   let view=location.hash==='#offres'?'offres':location.hash==='#qr'?'qr':'accueil';
   let entries=[],clock=null,loading=!preview,error='',copied='',lastRenderedDate='';
-  const currentDate=()=>preview?'2026-11-27':clock?parisDate(clock.utc+performance.now()-clock.measuredAt):null;
+  const currentDate=()=>backPreview?backDate:preview?'2026-11-27':clock?parisDate(clock.utc+performance.now()-clock.measuredAt):null;
   const loadTime=async()=>{
-    if(preview)return;
+    if(preview||backPreview)return;
     const url=new URL('index.html',base);
     url.searchParams.set('heure',String(Date.now()));
     const response=await fetch(url,{method:'HEAD',cache:'no-store'});
@@ -46,7 +52,7 @@
     if(preview){render();return;}
     try{
       const [_,response]=await Promise.all([
-        loadTime(),
+        backPreview?Promise.resolve():loadTime(),
         fetch(new URL('offres-2026.json?maj='+Date.now(),base),{cache:'no-store'})
       ]);
       if(!response.ok)throw Error('Offres indisponibles');
@@ -116,6 +122,7 @@
     const heading=`<header class="graphic-heading"><img src="${asset('entete-offres')}" alt="Vos offres du jour"><div class="graphic-date">${esc(labelDate(date))}</div></header>`;
     let content;
     if(error)content=panel('Connexion momentanément indisponible',error,true);
+    else if(backPreview&&loading)content=panel('Chargement du contrôle','Préparation des offres de cette journée…');
     else if(preview)content=`<section class="offers offers-count-${offers.length}">${offers.map(card).join('')}</section><p class="notice">Essai fictif : aucune offre utilisable en magasin.</p>`;
     else if(date<'2026-12-01')content=panel('Rendez-vous le 1er décembre','Les surprises des commerçants de Vence seront dévoilées chaque jour du 1er au 24 décembre. Conservez le même QR code.');
     else if(date>'2026-12-25')content=panel('Merci pour votre participation','Le calendrier de Noël 2026 est terminé.');
@@ -138,9 +145,9 @@
   render();
   void refresh();
   // Passage de jour automatique, y compris lors du retour sur un onglet resté ouvert.
-  setInterval(()=>{if(!preview&&clock){const today=currentDate();if(today!==lastRenderedDate)render();}},1000);
-  setInterval(()=>{if(!preview)void refresh();},180000);
-  function resume(){if(!preview&&document.visibilityState==='visible')void refresh();}
+  setInterval(()=>{if(!preview&&!backPreview&&clock){const today=currentDate();if(today!==lastRenderedDate)render();}},1000);
+  setInterval(()=>{if(!preview&&!backPreview)void refresh();},180000);
+  function resume(){if(!preview&&!backPreview&&document.visibilityState==='visible')void refresh();}
   document.addEventListener('visibilitychange',resume);
   window.addEventListener('pageshow',resume);
   window.addEventListener('focus',resume);
