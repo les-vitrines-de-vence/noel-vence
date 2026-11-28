@@ -119,7 +119,7 @@
       bind();return;
     }
     const offers=offersOn(date);
-    const heading=`<header class="graphic-heading"><img src="${asset('entete-offres')}" alt="Vos offres du jour"><div class="graphic-date">${esc(labelDate(date))}</div></header>`;
+    const heading=`<header class="poster-head" aria-label="Vos offres du jour"><div class="poster-date">${esc(labelDate(date))}</div></header>`;
     let content;
     if(error)content=panel('Connexion momentanément indisponible',error,true);
     else if(backPreview&&loading)content=panel('Chargement du contrôle','Préparation des offres de cette journée…');
@@ -128,7 +128,7 @@
     else if(date>'2026-12-25')content=panel('Merci pour votre participation','Le calendrier de Noël 2026 est terminé.');
     else if(offers.length)content=`<section class="offers offers-count-${offers.length}">${offers.map(card).join('')}</section><p class="notice">Les conditions et modalités de chaque offre sont fixées par l’établissement concerné.</p>`;
     else content=panel('Aucune offre publiée aujourd’hui','Revenez demain avec le même QR code.');
-    root.innerHTML=`<div class="app screen">${heading}${content}<div class="navigation"><button class="btn alt" id="home">Accueil</button><button class="btn" id="info">Comment ça marche ?</button></div><footer class="graphic-footer"><img src="${asset('pied-offres')}" alt="Une réalisation Papeterie Multi-Services – Vence"></footer></div>`;
+    root.innerHTML=`<div class="app screen christmas-offers">${heading}<div class="poster-body">${content}</div><footer class="poster-foot" aria-label="Une réalisation Papeterie Multi-Services – Vence"></footer><div class="navigation"><button class="btn alt" id="home">Accueil</button><button class="btn" id="info">Comment ça marche ?</button></div></div>`;
     bind();
   }
   function bind(){
