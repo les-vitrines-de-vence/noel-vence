@@ -382,3 +382,41 @@ html,body{min-height:100%;background:#052d23}
     font-size:clamp(13px,3.7vw,15px)
   }
 }
+
+/* Annonce temporaire du 28 au 30 novembre et finitions mobiles. */
+.christmas-offers .teaser-offers .offer{
+  border-color:#dfbc73;
+  background:#fff6e7;
+}
+.christmas-offers .teaser-offers .offer-heading .merchant{
+  font-size:clamp(22px,5.4vw,34px);
+}
+.christmas-offers .teaser-offers .offer-body{
+  padding-top:clamp(25px,5vw,42px);
+  padding-bottom:clamp(30px,5vw,45px);
+}
+.christmas-offers .teaser-offers .offer-message{
+  font-size:clamp(26px,6vw,40px);
+  line-height:1.2;
+  color:#7d2239;
+}
+.christmas-offers .teaser-offers .offer-body .content p.detail{
+  font-size:clamp(15px,3.4vw,19px);
+  line-height:1.5;
+}
+.christmas-offers .offer-message .offer-value{
+  max-width:100%;
+  white-space:normal;
+}
+.christmas-offers .offer-body .actions .btn{
+  min-height:44px;
+  overflow-wrap:break-word;
+}
+@media(max-width:390px){
+ .christmas-offers .poster-body .offer-body{
+   padding-left:clamp(12px,3.7vw,18px);
+   padding-right:clamp(12px,3.7vw,18px)
+ }
+ .christmas-offers .teaser-offers .offer-message{font-size:clamp(25px,7vw,29px)}
+ .christmas-offers .offer-body .content p.detail{font-size:14px}
+}
