@@ -161,3 +161,18 @@ html,body{min-height:100%;background:#052d23}
 
 /* Correction ciblée : supprimer uniquement la décoration en bas à gauche des fiches d’offres. */
 .poster-body .offer-body .deco{display:none!important}
+
+/* Correction des espaces verticaux : cadrage des zones du visuel d'origine,
+   sans modifier l'image ni les fiches des commerçants. */
+.christmas-offers .poster-head{
+  aspect-ratio:941 / 385;
+  background-position:center top;
+}
+.christmas-offers .poster-date{
+  top:72%;
+  height:17%;
+}
+.christmas-offers .poster-foot{
+  aspect-ratio:941 / 260;
+  background-position:center bottom;
+}
