@@ -72,3 +72,89 @@ html,body{min-height:100%;background:#052d23}
  .poster-body .offer-body .content{gap:8px}
  .poster-body .offer-body .deco{bottom:-17px;left:-7px;width:64px;height:64px}
 }
+
+/* Finitions 28 novembre : titres adaptatifs et confort de lecture.
+   Les textes sont conservés et les décorations fournies restent intactes. */
+.poster-body .offer-heading{
+  padding:clamp(13px,2.9vw,22px) clamp(14px,3.4vw,26px) clamp(12px,2.4vw,18px);
+  border-bottom:1px solid #dec9aa;
+}
+.poster-body .offer-heading .merchant{
+  font-family:Arial,Helvetica,sans-serif;
+  font-size:clamp(23px,5.7vw,36px);
+  line-height:1.13;
+  font-weight:800;
+  letter-spacing:.005em;
+  text-wrap:balance;
+  hyphens:auto;
+  overflow-wrap:break-word;
+}
+.poster-body .offer-heading .merchant.merchant--long{
+  font-size:clamp(21px,4.65vw,30px);
+  line-height:1.16;
+}
+.poster-body .offer-heading .merchant.merchant--very-long{
+  font-size:clamp(19px,4.05vw,26px);
+  line-height:1.18;
+  letter-spacing:0;
+}
+.poster-body .offer-heading .location{
+  margin:9px auto 0;
+  font-size:clamp(13px,3.1vw,16px);
+  line-height:1.4;
+  max-width:94%;
+}
+.poster-body .offer-body{
+  padding:clamp(14px,3vw,22px) clamp(18px,3.5vw,29px) clamp(20px,4vw,32px);
+}
+.poster-body .offer-body .content{
+  gap:clamp(12px,2.8vw,17px);
+  padding:0;
+  max-width:580px;
+  margin:0 auto;
+}
+.poster-body .offer-body .content h2{
+  font-size:clamp(21px,4.9vw,31px);
+  line-height:1.25;
+  text-wrap:pretty;
+}
+.poster-body .offer-body .content p.detail{
+  font-size:clamp(15px,3.35vw,18px);
+  line-height:1.5;
+  max-width:95%;
+  text-wrap:pretty;
+}
+.poster-body .offer-body .content .fine{
+  font-size:clamp(13px,2.95vw,16px);
+  line-height:1.45;
+}
+.poster-body .offer-body .deco{
+  left:0;
+  bottom:0;
+  width:clamp(40px,11vw,65px);
+  height:clamp(40px,11vw,65px);
+  opacity:.95;
+  background-size:contain;
+}
+.poster-body .offer{
+  border-radius:19px;
+  margin-bottom:clamp(15px,3.4vw,24px);
+}
+.poster-body .offer-body .content .actions{
+  gap:9px;
+}
+.poster-body .offer-body .content .actions .btn{
+  padding:11px 14px;
+  min-height:43px;
+}
+@media(max-width:420px){
+  .poster-body .offer-heading{padding:13px 12px 12px}
+  .poster-body .offer-heading .merchant{font-size:clamp(22px,5.9vw,27px)}
+  .poster-body .offer-heading .merchant.merchant--long{font-size:clamp(20px,5.15vw,24px)}
+  .poster-body .offer-heading .merchant.merchant--very-long{font-size:clamp(18px,4.8vw,22px)}
+  .poster-body .offer-heading .location{font-size:13px}
+  .poster-body .offer-body{padding:14px 18px 24px}
+  .poster-body .offer-body .content h2{font-size:clamp(20px,5.3vw,24px)}
+  .poster-body .offer-body .content p.detail{font-size:clamp(14px,3.85vw,16px)}
+  .poster-body .offer-body .deco{width:43px;height:43px;left:0;bottom:0}
+}
