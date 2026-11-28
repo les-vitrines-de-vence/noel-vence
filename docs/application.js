@@ -85,7 +85,9 @@
     const telHref=tel?'tel:'+tel.replace(/[^+0-9]/g,''):'';
     const href=siteLink(o.site);
     const name=esc(o.commerce), address=String(o.adresse||'').trim();
-    return `<article class="offer"><header class="offer-heading"><div class="merchant">${name}</div>${address?`<div class="location">${esc(address)}</div>`:''}</header><div class="offer-body"><div class="deco" style="background-image:url('${asset('deco'+(i%3+1))}')"></div><div class="content">
+    const titleLength=String(o.commerce||'').trim().length;
+    const titleSize=titleLength>48?'merchant--very-long':titleLength>28?'merchant--long':'';
+    return `<article class="offer"><header class="offer-heading"><div class="merchant ${titleSize}">${name}</div>${address?`<div class="location">${esc(address)}</div>`:''}</header><div class="offer-body"><div class="deco" style="background-image:url('${asset('deco'+(i%3+1))}')"></div><div class="content">
       ${fictif?'<span class="pill">TEST — OFFRE FICTIVE</span>':''}
       <h2>${esc(o.offre)}</h2>
       <p class="detail">${esc(o.conditions)}</p>
