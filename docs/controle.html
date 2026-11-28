@@ -33,7 +33,7 @@
     .preview-bar h2{margin:0;font-size:clamp(18px,3vw,24px);color:#153c2e;text-transform:capitalize}
     .preview-bar p{font-size:12px;margin:2px 0;color:#556a5d}
     .viewer{max-width:760px;margin:auto;background:#053428;border:5px solid #153d30;border-radius:10px;box-shadow:0 14px 35px #001f142b;overflow:hidden}
-    .viewer iframe{display:block;width:100%;height:1050px;min-height:700px;border:0;background:#053428}
+    .viewer iframe{display:block;width:100%;height:1px;min-height:0;border:0;background:#053428;overflow:hidden}
     .viewer-note{max-width:760px;margin:10px auto 24px;font-size:12px;line-height:1.5;color:#526054}
     .status{font-weight:700;color:#294a39}
     .legal{font-size:12px;color:#6a5640;border-left:3px solid #d1ab6d;padding-left:10px;margin:16px 0}
@@ -47,7 +47,7 @@
       .line button{flex:1 1 120px}
       .viewer{border-width:2px;border-radius:4px}
       .days{padding:10px 0}
-      .viewer iframe{min-height:700px}
+      .viewer iframe{min-height:0}
     }
   </style>
 </head>
@@ -78,7 +78,7 @@
     <span class="status">Aperçu avant diffusion</span>
   </div>
   <section class="viewer" aria-label="Page réelle du calendrier en prévisualisation">
-    <iframe id="apercu" title="Calendrier de Noël – page du jour en version back" loading="eager"></iframe>
+    <iframe id="apercu" title="Calendrier de Noël – page du jour en version back" loading="eager" scrolling="no"></iframe>
   </section>
   <p class="viewer-note">Cette fenêtre affiche directement le programme du calendrier, avec la date sélectionnée. Le 25 décembre, elle montre uniquement les vœux de Noël.</p>
   <div class="footnav">
@@ -125,8 +125,15 @@
       if(!doc)return;
       var el=doc.getElementById('application');
       if(!el)return;
-      var height=Math.ceil(Math.max(el.scrollHeight,el.offsetHeight));
-      if(height>0&&height<12000)frame.style.height=Math.max(height,540)+'px';
+      doc.documentElement.style.overflow='hidden';
+      doc.body.style.overflow='hidden';
+      var calendar=el.querySelector('.christmas-offers');
+      if(calendar)calendar.style.minHeight='0';
+      var height=Math.ceil(Math.max(el.scrollHeight,el.offsetHeight,doc.body.scrollHeight))+12;
+      if(height>0&&height<12000){
+        var target=Math.max(height,250);
+        if(Math.abs(frame.getBoundingClientRect().height-target)>2)frame.style.height=target+'px';
+      }
     }catch(e){}
   }
   var observer=null;
@@ -158,7 +165,7 @@
     var active=strip.querySelector('[aria-pressed="true"]');
     if(active)active.scrollIntoView({block:'nearest',inline:'nearest'});
     updateNames();
-    frame.style.height='1050px';
+    frame.style.height='1px';
     frame.src='index.html?mode=controle&date='+encodeURIComponent(date)+'#offres';
     var url=new URL(location.href);
     url.searchParams.set('jour',date);
