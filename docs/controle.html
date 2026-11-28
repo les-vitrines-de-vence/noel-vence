@@ -2,201 +2,185 @@
 <html lang="fr">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
   <meta name="robots" content="noindex,nofollow,noarchive">
-  <meta name="theme-color" content="#07382b">
-  <title>Contrôle des offres – Calendrier de Noël 2026</title>
-  <link rel="stylesheet" href="style.css">
+  <meta name="theme-color" content="#06382c">
+  <title>Version back – Contrôle du calendrier de Noël 2026</title>
   <style>
-    html,body{background:#f3f0e7;color:#18352c;font-family:Arial,Helvetica,sans-serif}
-    body{margin:0}
-    .review-header{background:#07382b;color:#fff;padding:26px max(18px,calc((100% - 960px)/2));border-bottom:5px solid #cba458}
-    .review-header h1{font-size:clamp(22px,4.5vw,34px);line-height:1.18;margin:8px 0}
-    .review-header p{font-size:14px;line-height:1.55;margin:5px 0}
-    .review-header .kicker{color:#f2d79d;letter-spacing:.07em;font-size:12px;font-weight:700}
-    .review-main{max-width:960px;margin:0 auto;padding:22px 14px 70px}
-    .review-tools{background:#fff;border:1px solid #d9d0bb;border-radius:16px;padding:16px;box-shadow:0 3px 10px #0001;position:relative;z-index:2}
-    .review-tools-grid{display:flex;flex-wrap:wrap;gap:12px;align-items:end}
-    .review-tools label{display:flex;flex-direction:column;gap:6px;font-size:13px;font-weight:700;flex:1 1 190px}
-    .review-tools select,.review-tools input{width:100%;min-height:44px;padding:10px;border:1px solid #8f988e;border-radius:8px;font:15px Arial,sans-serif;color:#18352c;background:#fff}
-    .review-tools button{min-height:44px;border:0;border-radius:8px;padding:10px 16px;background:#07382b;color:#fff;font:700 14px Arial,sans-serif}
-    .review-tools button:focus-visible,.review-tools a:focus-visible{outline:3px solid #bd6f26}
-    .review-tools p{font-size:12px;line-height:1.5;margin:12px 0 0;color:#526058}
-    .stats{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0}
-    .stat{background:transparent;border:0;padding:4px 0;font:700 13px Arial,sans-serif}
-    .review-day{margin:23px 0 28px;border:1px solid #d9d0bb;border-radius:16px;overflow:hidden;background:#fff}
-    .day-top{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:15px;background:#07382b;color:#fff}
-    .day-top h2{margin:0;font-size:clamp(19px,4vw,25px);color:#fff}
-    .day-top .count{font-size:13px;color:#f2d79d}
-    .review-preview{max-width:760px;margin:0 auto;background:#05382b}
-    .review-preview .offers{margin:0}
-    .review-preview .offer{margin-bottom:16px}
-    .review-preview .graphic-date{bottom:5.5%}
-    .review-supplement{padding:11px 17px;background:#fcf8ef;display:flex;justify-content:space-between;flex-wrap:wrap;gap:9px}
-    .review-supplement a{color:#07382b;font:700 13px Arial,sans-serif}
-    .meta{font:12px/1.5 Arial,sans-serif;color:#39453d}
-    .meta strong{color:#102e22}
-    .meta p{margin:6px 0}
-    .review-day .graphic-heading{position:relative}
-    .review-day .graphic-heading img{display:block;width:100%;height:auto}
-    .review-day .graphic-heading .graphic-date{color:#593318}
-    .notice-check{margin:0;padding:12px 18px;background:#f7eddd;color:#563d24;font:13px/1.5 Arial,sans-serif}
-    .empty{padding:38px 20px;background:#fff;border-radius:12px;text-align:center;line-height:1.5}
-    .offer .content{color:#302316}
-    .offer .content .merchant{font-size:15px}
-    .offer .content .detail{font-size:13px}
-    .offer .content .location{font-size:13px}
-    .offer .content p{overflow-wrap:anywhere}
-    .date-footer{background:#fff;padding:8px 16px;border-top:1px solid #eee0c8}
-    .date-footer p{font-size:12px;color:#415249}
-    .btn-copy{cursor:pointer;background:#0a4b3b;color:#fff;border:0;border-radius:16px;font:700 12px Arial,sans-serif;padding:9px 12px;min-height:38px}
-    @media(max-width:430px){.review-main{padding:14px 9px 60px}.review-tools{padding:12px}.day-top{padding:12px}.offer .content{padding:11px 8px}}
-    @media print{
-      html,body{background:#fff!important;color:#000!important}
-      .review-header{background:#fff!important;color:#000!important;padding:10px;border:0}
-      .review-header .kicker,.review-tools,.stats,.review-supplement,.btn-copy,.review-header p:last-child{display:none!important}
-      .review-main{max-width:none;padding:0}
-      .review-day{break-inside:avoid;margin:10px 0;border:1px solid #999}
-      .review-preview{max-width:none}
-      .offer{break-inside:avoid}
+    *{box-sizing:border-box}
+    html{background:#f0eee8}
+    body{margin:0;background:#f0eee8;color:#153c2e;font:15px/1.5 Arial,Helvetica,sans-serif}
+    button,select{font:inherit}
+    button{cursor:pointer}
+    .head{background:#07392d;color:#fff;padding:22px 16px 17px;border-bottom:4px solid #d9b46e}
+    .head-inner{max-width:1000px;margin:auto}
+    h1{margin:2px 0 7px;font:bold clamp(22px,4vw,34px)/1.12 Arial,sans-serif}
+    .intro{margin:0;color:#e8d9b2}
+    .label{font:bold 11px Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#edc785}
+    .app{max-width:1000px;margin:0 auto;padding:18px 14px 56px}
+    .toolbar{background:#fff;border:1px solid #dcd6c9;padding:14px;border-radius:12px}
+    .toolbar label{display:block;font-weight:700;margin-bottom:8px}
+    .line{display:flex;flex-wrap:wrap;align-items:center;gap:9px}
+    .line select{flex:1 1 260px;min-width:0;min-height:44px;border-radius:8px;border:1px solid #748b7c;padding:8px 12px;background:#fff;color:#153c2e}
+    .line button{min-height:44px;padding:8px 15px;border-radius:8px;border:1px solid #0a4836;background:#0a4836;color:#fff;font-weight:700}
+    .line button:disabled{opacity:.42;cursor:not-allowed}
+    .line button:focus-visible,.days button:focus-visible{outline:3px solid #ecad2d;outline-offset:2px}
+    .note{margin:10px 0 0;font-size:12px;color:#475e51}
+    .days{display:flex;gap:6px;overflow-x:auto;padding:13px 0 9px;scrollbar-width:thin}
+    .days button{flex:0 0 auto;min-width:49px;min-height:43px;padding:5px 10px;background:#fff;color:#123a2c;border-radius:8px;border:1px solid #bcc5bc;font-weight:700}
+    .days button[aria-pressed="true"]{color:#fff;background:#0b513e;border-color:#0b513e}
+    .preview-bar{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:12px 0}
+    .preview-bar h2{margin:0;font-size:clamp(18px,3vw,24px);color:#153c2e;text-transform:capitalize}
+    .preview-bar p{font-size:12px;margin:2px 0;color:#556a5d}
+    .viewer{max-width:760px;margin:auto;background:#053428;border:5px solid #153d30;border-radius:10px;box-shadow:0 14px 35px #001f142b;overflow:hidden}
+    .viewer iframe{display:block;width:100%;height:1050px;min-height:700px;border:0;background:#053428}
+    .viewer-note{max-width:760px;margin:10px auto 24px;font-size:12px;line-height:1.5;color:#526054}
+    .status{font-weight:700;color:#294a39}
+    .legal{font-size:12px;color:#6a5640;border-left:3px solid #d1ab6d;padding-left:10px;margin:16px 0}
+    .footnav{display:flex;gap:9px;justify-content:center;margin-top:24px}
+    .footnav button{min-height:44px;background:#0a4836;color:#fff;border:0;border-radius:8px;padding:8px 16px;font-weight:700}
+    .footnav button:disabled{opacity:.42}
+    @media(max-width:600px){
+      .head{padding:20px 12px 15px}
+      .app{padding:13px 7px 35px}
+      .toolbar{padding:11px}
+      .line button{flex:1 1 120px}
+      .viewer{border-width:2px;border-radius:4px}
+      .days{padding:10px 0}
+      .viewer iframe{min-height:700px}
     }
   </style>
 </head>
 <body>
-<header class="review-header">
-  <div class="kicker">LES VITRINES DE VENCE • CONTRÔLE DU CALENDRIER</div>
-  <h1>Vérification des offres de décembre 2026</h1>
-  <p>Consultez les 24 journées et leurs offres avant la diffusion. Cette page est en lecture seule : elle ne modifie pas le calendrier public.</p>
-  <p>Attention : cette adresse n’est pas protégée par un mot de passe. Ne partagez pas le lien de contrôle.</p>
+<header class="head">
+  <div class="head-inner">
+    <div class="label">Les Vitrines de Vence – Version back</div>
+    <h1>Contrôle des pages du calendrier</h1>
+    <p class="intro">Parcours les 25 journées de décembre et contrôle chaque page telle qu’elle apparaîtra sur le site.</p>
+  </div>
 </header>
-<main class="review-main">
-  <section class="review-tools" aria-label="Filtres de consultation">
-    <div class="review-tools-grid">
-      <label>Choisir une journée
-        <select id="jour">
-          <option value="">Toutes les journées (1er–25 décembre)</option>
-        </select>
-      </label>
-      <label>Rechercher un commerce ou une offre
-        <input id="recherche" type="search" autocomplete="off" placeholder="Nom, adresse, offre, conditions…">
-      </label>
-      <button type="button" id="tout">Tout afficher</button>
-      <button type="button" id="imprimer">Imprimer</button>
+<main class="app">
+  <section class="toolbar" aria-label="Navigation de contrôle">
+    <label for="jour">Journée à contrôler</label>
+    <div class="line">
+      <button type="button" id="precedent" aria-label="Journée précédente">← Précédent</button>
+      <select id="jour" aria-label="Choisir une date"></select>
+      <button type="button" id="suivant" aria-label="Journée suivante">Suivant →</button>
     </div>
-    <p>Les fiches reprennent les données du calendrier publié. Seules les adresses déjà renseignées sont affichées.</p>
+    <p class="note">La navigation change uniquement la page de prévisualisation. Elle ne modifie ni les offres ni la date du calendrier public.</p>
   </section>
-  <div id="stats" class="stats" aria-live="polite"></div>
-  <div id="resultat" role="region" aria-label="Offres à contrôler" aria-live="polite"><div class="empty">Chargement des offres…</div></div>
+  <nav class="days" aria-label="Accès rapide aux journées" id="jours"></nav>
+  <div class="preview-bar">
+    <div>
+      <h2 id="titre">Prévisualisation</h2>
+      <p id="commerce">Chargement des commerçants…</p>
+    </div>
+    <span class="status">Aperçu avant diffusion</span>
+  </div>
+  <section class="viewer" aria-label="Page réelle du calendrier en prévisualisation">
+    <iframe id="apercu" title="Calendrier de Noël – page du jour en version back" loading="eager"></iframe>
+  </section>
+  <p class="viewer-note">Cette fenêtre affiche directement le programme du calendrier, avec la date sélectionnée. Le 25 décembre, elle montre uniquement les vœux de Noël.</p>
+  <div class="footnav">
+    <button id="precedent-bas" type="button">← Jour précédent</button>
+    <button id="suivant-bas" type="button">Jour suivant →</button>
+  </div>
+  <p class="legal">Cette page de contrôle n’est pas protégée par un mot de passe. Ne diffuse pas son adresse : sur GitHub Pages, l’absence de lien public ne garantit pas la confidentialité.</p>
 </main>
 <script>
 (function(){
   'use strict';
-  var select=document.getElementById('jour');
-  var search=document.getElementById('recherche');
-  var result=document.getElementById('resultat');
-  var stats=document.getElementById('stats');
-  var offers=[];
-  var dateFmt=new Intl.DateTimeFormat('fr-FR',{dateStyle:'full',timeZone:'Europe/Paris'});
-  function esc(value){
-    return String(value == null ? '' : value).replace(/[&<>"']/g,function(char){
-      return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char];
-    });
-  }
-  function dayDate(n){return '2026-12-'+String(n).padStart(2,'0');}
-  function dateLabel(s){return dateFmt.format(new Date(s+'T12:00:00Z'));}
-  function normalize(s){return String(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();}
-  function matchOffer(o,q){
-    return !q || normalize([o.date,o.commerce,o.adresse,o.offre,o.conditions,o.telephone,o.site,o.code].join(' ')).includes(normalize(q));
-  }
-  function offerCard(o,i){
-    var address=String(o.adresse||'').trim();
-    var extras='';
-    if(o.telephone)extras+='<p><strong>Téléphone :</strong> '+esc(o.telephone)+'</p>';
-    if(o.site)extras+='<p><strong>Site / réseau :</strong> '+esc(o.site)+'</p>';
-    if(o.code)extras+='<p><strong>Code :</strong> '+esc(o.code)+'</p>';
-    return '<article class="offer"><header class="offer-heading"><div class="merchant">'+esc(o.commerce)+'</div>'+
-      (address?'<div class="location">'+esc(address)+'</div>':'')+
-      '</header><div class="offer-body"><div class="deco" style="background-image:url(\'assets/deco'+((i%3)+1)+'.webp\')"></div><div class="content">'+
-      '<h2>'+esc(o.offre)+'</h2>'+
-      '<p class="detail">'+esc(o.conditions)+'</p>'+
-      (o.code?'<p class="fine">Code : <strong>'+esc(o.code)+'</strong></p>':'')+
-      '<div class="meta">'+extras+'</div>'+
-      '</div></div></article>';
-  }
-  function dayBlock(date,dayOffers){
-    var isChristmas=date==='2026-12-25';
-    var cards=isChristmas
-      ?'<div class="full-image"><img src="assets/noel.webp" alt="Joyeux Noël des Vitrines de Vence"></div><p class="notice-check">25 décembre : message de Noël uniquement, aucune offre.</p>'
-      :'<header class="graphic-heading"><img src="assets/entete-offres.webp" alt="Vos offres du jour"><div class="graphic-date">'+esc(dateLabel(date))+'</div></header>'+
-       '<section class="offers offers-count-'+dayOffers.length+'">'+dayOffers.map(offerCard).join('')+'</section>'+
-       '<div class="graphic-footer"><img src="assets/pied-offres.webp" alt="Papeterie Multi-Services – Vence"></div>';
-    return '<section class="review-day" id="jour-'+esc(date)+'">'+
-      '<div class="day-top"><h2>'+esc(dateLabel(date))+'</h2><span class="count">'+(isChristmas?'Vœux de Noël':dayOffers.length+' offre'+(dayOffers.length>1?'s':''))+'</span></div>'+
-      '<div class="review-preview">'+cards+'</div>'+
-      '<div class="review-supplement"><a href="?jour='+esc(date)+'">Afficher seulement ce jour</a><button type="button" class="btn-copy" data-copyday="'+esc(date)+'">Copier les informations</button></div>'+
-      '</section>';
-  }
-  function allDays(){
-    var a=[];for(var day=1;day<=25;day++)a.push(dayDate(day));return a;
-  }
-  function filterRender(){
-    var q=search.value.trim();
-    var day=select.value;
-    var days=day?[day]:allDays();
-    var found=0,parts=[];
-    for(var i=0;i<days.length;i++){
-      var date=days[i];
-      if(date==='2026-12-25' && !q){parts.push(dayBlock(date,[]));continue;}
-      var list=offers.filter(function(o){return o.date===date&&matchOffer(o,q);});
-      if(!list.length)continue;
-      found+=list.length;
-      parts.push(dayBlock(date,list));
-    }
-    stats.innerHTML='<span class="stat">'+found+' offre'+(found>1?'s':'')+' affichée'+(found>1?'s':'')+'</span>'+
-      '<span class="stat">Calendrier 2026 – lecture seule</span>';
-    result.innerHTML=parts.length?parts.join(''):'<div class="empty">Aucune offre ne correspond à la recherche.</div>';
-    var u=new URL(window.location.href);
-    if(day)u.searchParams.set('jour',day);else u.searchParams.delete('jour');
-    history.replaceState(null,'',u.pathname+u.search);
-  }
-  function copyDay(day){
-    var list=offers.filter(function(o){return o.date===day;});
-    var text='Calendrier de Noël – '+dateLabel(day)+'\n\n'+
-      (day==='2026-12-25'?'Joyeux Noël – aucune offre':list.map(function(o){
-       return 'Commerce : '+o.commerce+'\nAdresse : '+(o.adresse||'À confirmer')+'\nOffre : '+o.offre+
-         '\nConditions : '+o.conditions+(o.telephone?'\nTéléphone : '+o.telephone:'')+
-         (o.site?'\nSite : '+o.site:'')+(o.code?'\nCode : '+o.code:'');
-      }).join('\n\n'));
-    if(navigator.clipboard&&navigator.clipboard.writeText){
-      navigator.clipboard.writeText(text).then(function(){window.alert('Informations copiées.');},function(){window.prompt('Copier :',text);});
-    }else window.prompt('Copier :',text);
-  }
-  document.getElementById('tout').addEventListener('click',function(){select.value='';search.value='';filterRender();window.scrollTo(0,0);});
-  document.getElementById('imprimer').addEventListener('click',function(){window.print();});
-  select.addEventListener('change',function(){filterRender();});
-  search.addEventListener('input',function(){filterRender();});
-  result.addEventListener('click',function(event){
-    var b=event.target.closest('[data-copyday]');
-    if(b)copyDay(b.getAttribute('data-copyday'));
-  });
-  allDays().forEach(function(date){
+  var dates=[];
+  for(var n=1;n<=25;n++)dates.push('2026-12-'+String(n).padStart(2,'0'));
+  var params=new URLSearchParams(location.search);
+  var initial=params.get('jour');
+  var selected=dates.includes(initial)?initial:dates[0];
+  var sel=document.getElementById('jour');
+  var strip=document.getElementById('jours');
+  var frame=document.getElementById('apercu');
+  var title=document.getElementById('titre');
+  var commerce=document.getElementById('commerce');
+  var prev=document.getElementById('precedent');
+  var next=document.getElementById('suivant');
+  var prevB=document.getElementById('precedent-bas');
+  var nextB=document.getElementById('suivant-bas');
+  var names={};
+  var fmt=new Intl.DateTimeFormat('fr-FR',{weekday:'long',day:'numeric',month:'long',year:'numeric',timeZone:'Europe/Paris'});
+  function label(d){return fmt.format(new Date(d+'T12:00:00Z'));}
+  dates.forEach(function(date,i){
     var option=document.createElement('option');
-    option.value=date;
-    option.textContent=dateLabel(date);
-    select.appendChild(option);
+    option.value=date;option.textContent=label(date);
+    sel.appendChild(option);
+    var b=document.createElement('button');
+    b.type='button';b.textContent=String(i+1);
+    b.title=label(date);
+    b.setAttribute('aria-label','Afficher le '+label(date));
+    b.dataset.date=date;
+    b.addEventListener('click',function(){show(date);});
+    strip.appendChild(b);
   });
-  var requested=new URLSearchParams(location.search).get('jour');
-  if(requested && allDays().includes(requested))select.value=requested;
+  function resize(){
+    try{
+      var doc=frame.contentDocument;
+      if(!doc)return;
+      var el=doc.getElementById('application');
+      if(!el)return;
+      var height=Math.ceil(Math.max(el.scrollHeight,el.offsetHeight));
+      if(height>0&&height<12000)frame.style.height=Math.max(height,540)+'px';
+    }catch(e){}
+  }
+  var observer=null;
+  frame.addEventListener('load',function(){
+    if(observer){observer.disconnect();observer=null;}
+    resize();
+    try{
+      var el=frame.contentDocument.getElementById('application');
+      if(el&&typeof ResizeObserver!=='undefined'){
+        observer=new ResizeObserver(resize);
+        observer.observe(el);
+      }
+    }catch(e){}
+    setTimeout(resize,350);
+  });
+  function updateNames(){
+    var list=names[selected]||[];
+    commerce.textContent=selected==='2026-12-25'?'Message de Noël – aucune offre':list.length?list.join(' · '):'Journée du calendrier';
+  }
+  function show(date){
+    if(!dates.includes(date))return;
+    selected=date;
+    sel.value=date;
+    title.textContent=label(date);
+    var i=dates.indexOf(date);
+    prev.disabled=prevB.disabled=(i===0);
+    next.disabled=nextB.disabled=(i===dates.length-1);
+    strip.querySelectorAll('button').forEach(function(b){b.setAttribute('aria-pressed',String(b.dataset.date===date));});
+    var active=strip.querySelector('[aria-pressed="true"]');
+    if(active)active.scrollIntoView({block:'nearest',inline:'nearest'});
+    updateNames();
+    frame.style.height='1050px';
+    frame.src='index.html?mode=controle&date='+encodeURIComponent(date)+'#offres';
+    var url=new URL(location.href);
+    url.searchParams.set('jour',date);
+    history.replaceState(null,'',url.pathname+url.search);
+  }
+  function move(step){show(dates[Math.max(0,Math.min(24,dates.indexOf(selected)+step))]);}
+  sel.addEventListener('change',function(){show(sel.value);});
+  prev.addEventListener('click',function(){move(-1);});
+  next.addEventListener('click',function(){move(1);});
+  prevB.addEventListener('click',function(){move(-1);window.scrollTo({top:0,behavior:'smooth'});});
+  nextB.addEventListener('click',function(){move(1);window.scrollTo({top:0,behavior:'smooth'});});
   fetch('offres-2026.json?controle='+Date.now(),{cache:'no-store'})
-    .then(function(response){if(!response.ok)throw Error('Impossible de charger les offres');return response.json();})
+    .then(function(r){if(!r.ok)throw Error('Chargement impossible');return r.json();})
     .then(function(data){
-      if(!data || !Array.isArray(data.offres))throw Error('Format des offres invalide');
-      offers=data.offres.filter(function(o){
-        return o && /^2026-12-(0[1-9]|1[0-9]|2[0-4])$/.test(o.date) && typeof o.commerce==='string' && typeof o.offre==='string';
+      (data.offres||[]).forEach(function(o){
+        if(!names[o.date])names[o.date]=[];
+        if(!names[o.date].includes(o.commerce))names[o.date].push(o.commerce);
       });
-      filterRender();
+      updateNames();
     })
-    .catch(function(error){stats.textContent='';result.innerHTML='<div class="empty">Erreur de chargement : '+esc(error.message)+'. Réessayez en actualisant la page.</div>';});
+    .catch(function(){commerce.textContent='Prévisualisation disponible ; noms non chargés dans le bandeau';});
+  show(selected);
 })();
 </script>
 </body>
