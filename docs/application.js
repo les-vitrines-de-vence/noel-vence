@@ -79,6 +79,17 @@
       return ['http:','https:'].includes(url.protocol)?url.href:'';
     }catch{return '';}
   };
+  // Présentation éditoriale : les données originales restent inchangées.
+  // Une offre peut contenir plusieurs propositions séparées par des retours à la ligne.
+  const offerMarkup=raw=>{
+    const lines=String(raw||'').split(/\r?\n/).filter(line=>line.trim());
+    return lines.map((line,i)=>{
+      const escaped=esc(line);
+      const emphasized=escaped.replace(/^([–−-]?\s*\d+(?:[,.]\d+)?\s*(?:%|€))(?=\s|$)/,
+        '<span class="offer-value">$1</span>');
+      return `<span class="offer-line${i===0?' offer-line--lead':''}">${emphasized}</span>`;
+    }).join('');
+  };
   function card(o,i){
     const fictif=!!o.fictif;
     const tel=typeof o.telephone==='string'?o.telephone.split(/[;,]/)[0].trim():'';
@@ -89,7 +100,7 @@
     const titleSize=titleLength>48?'merchant--very-long':titleLength>28?'merchant--long':'';
     return `<article class="offer"><header class="offer-heading"><div class="merchant ${titleSize}">${name}</div>${address?`<div class="location">${esc(address)}</div>`:''}</header><div class="offer-body"><div class="deco" style="background-image:url('${asset('deco'+(i%3+1))}')"></div><div class="content">
       ${fictif?'<span class="pill">TEST — OFFRE FICTIVE</span>':''}
-      <h2>${esc(o.offre).replace(/\r?\n/g,'<br>')}</h2>
+      <h2 class="offer-message">${offerMarkup(o.offre)}</h2>
       <p class="detail">${esc(o.conditions)}</p>
       ${o.code?`<p class="fine">Code : <strong>${esc(o.code)}</strong></p>`:''}
       <div class="actions">${o.code?`<button type="button" class="btn alt copy" data-code="${esc(o.code)}">Copier le code</button>`:''}
