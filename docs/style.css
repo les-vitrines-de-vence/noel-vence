@@ -38,3 +38,37 @@ html,body{min-height:100%;background:#052d23}
 .offer-body .content{min-width:0}
 @media (min-width:560px){.offer-body{grid-template-columns:27% minmax(0,1fr);min-height:215px}}
 @media (max-width:390px){.offer-body{grid-template-columns:28% minmax(0,1fr)}.offer-heading{padding:13px 9px 10px}.offer-heading .merchant{font-size:clamp(21px,5.8vw,29px)}}
+
+
+/* Calendrier de Noël 2026 – fond authentique fourni par l'association.
+   Même présentation dans le calendrier public et le mode back. */
+.christmas-offers{background:#043b2d;overflow:hidden}
+.poster-head{position:relative;width:100%;aspect-ratio:941 / 500;background:#043a2c url('assets/fond-offres.webp') center top / 100% auto no-repeat}
+.poster-date{position:absolute;top:55.5%;left:18%;right:18%;height:13%;display:flex;align-items:center;justify-content:center;color:#704619;font:700 clamp(12px,3.2vw,24px)/1.15 Arial,Helvetica,sans-serif;text-align:center;text-transform:capitalize}
+.poster-body{background:#053c2d;padding:4px 12px 8px}
+.poster-body .offers{background:transparent;padding:9px 5px 0}
+.poster-body .offer{position:relative;display:block;overflow:visible;max-width:720px;min-height:0;margin:0 auto 20px;border:2px solid #d7b16c;border-radius:19px;background:#fff5e7;color:#312820;box-shadow:0 4px 11px #001b124a}
+.poster-body .offer-heading{position:relative;background:transparent;padding:16px 16px 10px;border-bottom:1px solid #e2cfae;text-align:center}
+.poster-body .offer-heading .merchant{font:800 clamp(20px,5.15vw,32px)/1.13 Arial,Helvetica,sans-serif;text-align:center;text-transform:uppercase;letter-spacing:.018em;overflow-wrap:anywhere;color:#083a2c}
+.poster-body .offer-heading .location{display:block;margin:7px auto 0;text-align:center;font:500 clamp(12px,2.7vw,16px)/1.42 Arial,Helvetica,sans-serif;color:#4a4034}
+.poster-body .offer-body{position:relative;display:block;min-height:0;padding:10px 13px 16px}
+.poster-body .offer-body .deco{position:absolute;bottom:-24px;left:-13px;width:clamp(55px,14vw,90px);height:clamp(55px,14vw,90px);background-color:transparent;background-size:contain;background-position:left bottom;background-repeat:no-repeat;pointer-events:none;z-index:2}
+.poster-body .offer-body .content{display:flex;flex-direction:column;gap:10px;align-items:stretch;justify-content:flex-start;padding:5px 5px 0;min-width:0;text-align:center}
+.poster-body .offer-body .content h2{color:#782136;font:700 clamp(19px,4.7vw,30px)/1.23 Arial,Helvetica,sans-serif;text-align:center;overflow-wrap:anywhere;margin:0}
+.poster-body .offer-body .content p.detail{color:#44372b;font:400 clamp(13px,3vw,17px)/1.48 Arial,Helvetica,sans-serif;text-align:center;margin:0 auto;max-width:98%}
+.poster-body .offer-body .content .fine{font:400 clamp(12px,2.6vw,15px)/1.45 Arial,Helvetica,sans-serif;text-align:center;color:#5a4938;margin:0}
+.poster-body .offer-body .content .actions{justify-content:center;margin:5px 0 0;gap:8px}
+.poster-body .offer-body .content .pill{align-self:center}
+.poster-body .offer-body .content .btn{font-size:clamp(12px,2.8vw,14px)}
+.poster-body .notice{background:transparent;margin:5px 10px 16px;padding:5px 7px;font-size:clamp(12px,2.9vw,15px)}
+.poster-body .panel{margin:14px 13px 20px}
+.poster-foot{width:100%;aspect-ratio:941 / 392;background:#043a2c url('assets/fond-offres.webp') center bottom / 100% auto no-repeat}
+.christmas-offers>.navigation{background:#043a2c;padding:10px 12px 30px}
+@media(max-width:420px){
+ .poster-body{padding:0 6px 4px}
+ .poster-body .offer{margin-bottom:17px;border-radius:16px}
+ .poster-body .offer-heading{padding:13px 11px 9px}
+ .poster-body .offer-body{padding:9px 11px 17px}
+ .poster-body .offer-body .content{gap:8px}
+ .poster-body .offer-body .deco{bottom:-17px;left:-7px;width:64px;height:64px}
+}
