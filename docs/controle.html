@@ -166,7 +166,7 @@
     if(active)active.scrollIntoView({block:'nearest',inline:'nearest'});
     updateNames();
     frame.style.height='1px';
-    frame.src='index.html?mode=controle&date='+encodeURIComponent(date)+'#offres';
+    frame.src='index.html?mode=controle&date='+encodeURIComponent(date)+'&version=20261128-lignes#offres';
     var url=new URL(location.href);
     url.searchParams.set('jour',date);
     history.replaceState(null,'',url.pathname+url.search);
