@@ -137,6 +137,15 @@
     if(error)content=panel('Connexion momentanément indisponible',error,true);
     else if(backPreview&&loading)content=panel('Chargement du contrôle','Préparation des offres de cette journée…');
     else if(preview)content=`<section class="offers offers-count-${offers.length}">${offers.map(card).join('')}</section><p class="notice">Essai fictif : aucune offre utilisable en magasin.</p>`;
+    else if(date>='2026-11-28'&&date<='2026-11-30'){
+      const annonce={
+        commerce:'Les Vitrines de Vence',
+        offre:'Les offres arrivent bientôt !',
+        conditions:'Dès le 1er décembre 2026, retrouvez chaque jour les surprises des commerçants de Vence. Revenez avec ce même QR code.',
+        annonce:true
+      };
+      content=`<section class="offers offers-count-1 teaser-offers">${card(annonce,0)}</section>`;
+    }
     else if(date<'2026-12-01')content=panel('Rendez-vous le 1er décembre','Les surprises des commerçants de Vence seront dévoilées chaque jour du 1er au 24 décembre. Conservez le même QR code.');
     else if(date>'2026-12-25')content=panel('Merci pour votre participation','Le calendrier de Noël 2026 est terminé.');
     else if(offers.length)content=`<section class="offers offers-count-${offers.length}">${offers.map(card).join('')}</section><p class="notice">Les conditions et modalités de chaque offre sont fixées par l’établissement concerné.</p>`;
