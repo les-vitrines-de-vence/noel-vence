@@ -27,3 +27,14 @@ html,body{min-height:100%;background:#052d23}
 
 /* Ajustements sans retouche des illustrations */
 .mode-caption{padding:12px 16px;color:#fff5d7;text-align:center;font:700 12px/1.5 Arial,sans-serif;background:#082e25}.screen .graphic-heading{display:block}.offer .content{overflow-wrap:anywhere}@media(max-width:400px){.graphic-date{font-size:12px}.offer{border-radius:16px}.offer .content{padding:11px 8px}}
+
+/* Présentation des enseignes : titre centré, en majuscules, adresse connue en dessous. */
+.offer{display:block;min-height:0}
+.offer-heading{padding:17px 13px 13px;text-align:center;background:#fff4df;border-bottom:1px solid #dfc89e}
+.offer-heading .merchant{font:800 clamp(22px,5.7vw,34px)/1.12 Arial,Helvetica,sans-serif;color:#073a2e;text-transform:uppercase;letter-spacing:.025em;overflow-wrap:anywhere}
+.offer-heading .location{margin:7px auto 0;font:500 clamp(12px,3.2vw,16px)/1.35 Arial,Helvetica,sans-serif;color:#3b3127;text-align:center;overflow-wrap:anywhere}
+.offer-body{display:grid;grid-template-columns:29% minmax(0,1fr);min-height:180px}
+.offer-body .deco{min-height:100%;background-position:left center;background-size:cover}
+.offer-body .content{min-width:0}
+@media (min-width:560px){.offer-body{grid-template-columns:27% minmax(0,1fr);min-height:215px}}
+@media (max-width:390px){.offer-body{grid-template-columns:28% minmax(0,1fr)}.offer-heading{padding:13px 9px 10px}.offer-heading .merchant{font-size:clamp(21px,5.8vw,29px)}}
