@@ -24,9 +24,9 @@
     },
     {
       "date": "2026-12-04",
-      "commerce": "Serenity by Laloux — Hair Spa",
+      "commerce": "Serenity by Laloux\n— Hair Spa",
       "adresse": "1 rue du Marché, 06140 Vence",
-      "offre": "–15 % sur les rituels express. Tarifs affichés : séchage naturel 51 € (au lieu de 60 €), brushing 68 € (au lieu de 80 €), coupe-brushing 89,25 € (au lieu de 105 €).",
+      "offre": "–15 % sur les rituels express.\nTarifs affichés :\nséchage naturel 51 € (au lieu de 60 €),\nbrushing 68 € (au lieu de 80 €),\ncoupe-brushing 89,25 € (au lieu de 105 €).",
       "conditions": "Offre valable uniquement le 4 décembre 2026.",
       "telephone": "06 07 51 43 66",
       "site": "Instagram : @serenitybylaloux"
@@ -56,14 +56,14 @@
       "date": "2026-12-08",
       "commerce": "La Coquetterie Vençoise",
       "adresse": "38 avenue Marcellin Maurel, 06140 Vence",
-      "offre": "Un joli plaid offert dès 100 € d’achat, y compris pour l’achat d’une carte cadeau (plaid d’une valeur de 29,90 €).",
+      "offre": "Un joli plaid offert dès 100 € d’achat,\ny compris pour l’achat d’une carte cadeau (plaid d’une valeur de 29,90 €).",
       "conditions": "Le 8 décembre 2026, dans la limite des stocks disponibles. Non cumulable avec une autre offre."
     },
     {
       "date": "2026-12-08",
       "commerce": "Les Créations du Bonheur",
       "adresse": "",
-      "offre": "–10 % sur toute la boutique en ligne avec le code AVENT8.",
+      "offre": "–10 % sur toute la boutique en ligne\navec le code AVENT8.",
       "conditions": "Uniquement le 8 décembre 2026, hors cartes cadeaux et promotions en cours.",
       "site": "www.lescreasdubonheur.fr",
       "code": "AVENT8"
@@ -72,13 +72,13 @@
       "date": "2026-12-09",
       "commerce": "La Vence Céleste",
       "adresse": "",
-      "offre": "Portrait astrologique essentiel à 35 € au lieu de 50 € (document personnalisé de 3 pages) ; consultation astrologique complète à 95 € au lieu de 130 € (1 h 30).",
+      "offre": "Portrait astrologique essentiel à 35 € au lieu de 50 € (document personnalisé de 3 pages) ;\nconsultation astrologique complète à 95 € au lieu de 130 € (1 h 30).",
       "conditions": "Du 9 au 31 décembre 2026. Dans la limite des 10 premières demandes pour le portrait et des 5 premières réservations pour la consultation. Réservation par message.",
       "telephone": "06 23 27 12 40"
     },
     {
       "date": "2026-12-10",
-      "commerce": "Inside Shine — Stéphanie B",
+      "commerce": "Inside Shine\n— Stéphanie B",
       "adresse": "",
       "offre": "–20 % sur toutes les prestations d’onglerie et d’épilation.",
       "conditions": "Offre annoncée pour le 10 décembre 2026. Modalités auprès de l’établissement."
@@ -95,14 +95,14 @@
       "date": "2026-12-11",
       "commerce": "L’Atelier du Printemps",
       "adresse": "58 avenue Colonel Méyère, 06140 Vence",
-      "offre": "–10 % sur une retouche ; –20 % sur une sélection de créations (sacs, peluches, petites trousses) ; un organiseur de sac offert pour tout achat en boutique.",
+      "offre": "–10 % sur une retouche ;\n–20 % sur une sélection de créations (sacs, peluches, petites trousses) ;\nun organiseur de sac offert pour tout achat en boutique.",
       "conditions": "Le 11 décembre 2026. Conditions auprès de l’atelier."
     },
     {
       "date": "2026-12-12",
       "commerce": "Papeterie Multi-Services",
       "adresse": "11 avenue Marcellin Maurel, 06140 Vence",
-      "offre": "40 % cagnottés sur les achats éligibles avec la carte Fidèle. Exemple : 50 € d’achats éligibles = 20 € crédités sur la cagnotte.",
+      "offre": "40 % cagnottés sur les achats éligibles avec la carte Fidèle.\nExemple : 50 € d’achats éligibles = 20 € crédités sur la cagnotte.",
       "conditions": "Du 1er au 25 décembre 2026. Cagnotte utilisable en janvier 2027. Hors cartouches d’encre et services Graphiste 360°.",
       "telephone": "04 93 58 51 77"
     },
@@ -123,15 +123,15 @@
     },
     {
       "date": "2026-12-15",
-      "commerce": "Marianne — Au Cœur d’une Artis’Âme",
+      "commerce": "Marianne\n— Au Cœur d’une Artis’Âme",
       "adresse": "",
-      "offre": "Petit pochon magique comprenant un ange de lumière (couleur aléatoire) et une perle de sagesse ; –20 % sur toutes les créations et prestations.",
+      "offre": "Petit pochon magique comprenant un ange de lumière (couleur aléatoire) et une perle de sagesse ;\n–20 % sur toutes les créations et prestations.",
       "conditions": "Réservée aux 10 premières personnes, le 15 décembre 2026.",
       "telephone": "06 63 86 47 67"
     },
     {
       "date": "2026-12-16",
-      "commerce": "Agence AXA AOC — Assez, Orru, Chauvet",
+      "commerce": "Agence AXA AOC\n— Assez, Orru, Chauvet",
       "adresse": "",
       "offre": "Venez en agence comparer votre complémentaire santé et repartez avec un bon d’achat chez un commerçant vençois ou un cadeau santé exclusif.",
       "conditions": "Le 16 décembre 2026. Conditions auprès de l’agence."
@@ -140,7 +140,7 @@
       "date": "2026-12-17",
       "commerce": "Matness Coffee",
       "adresse": "125 avenue Rhin et Danube, 06140 Vence",
-      "offre": "1 latte offert pour 1 latte acheté ; 1 cookie offert pour 1 cookie acheté.",
+      "offre": "1 latte offert pour 1 latte acheté ;\n1 cookie offert pour 1 cookie acheté.",
       "conditions": "Le 17 décembre 2026. Conditions auprès de l’établissement."
     },
     {
@@ -152,7 +152,7 @@
     },
     {
       "date": "2026-12-18",
-      "commerce": "Caroline — art-thérapeute spécialisée en médiation musicale",
+      "commerce": "Caroline\n— art-thérapeute\nspécialisée en médiation musicale",
       "adresse": "28 place du Grand Jardin, 06140 Vence",
       "offre": "Massage sonore découverte à 35 € au lieu de 50 €.",
       "conditions": "Offre découverte valable jusqu’au 15 janvier 2027.",
@@ -167,7 +167,7 @@
     },
     {
       "date": "2026-12-20",
-      "commerce": "Patrice Arbona — maître chocolatier glacier",
+      "commerce": "Patrice Arbona\n— maître chocolatier glacier",
       "adresse": "12 avenue Marcellin Maurel, 06140 Vence",
       "offre": "–10 % sur les ballotins de ganaches et pralinés.",
       "conditions": "Le 20 décembre 2026. Conditions auprès de l’établissement."
@@ -176,7 +176,7 @@
       "date": "2026-12-21",
       "commerce": "La Galerie de la Pierre",
       "adresse": "6 avenue Marcellin Maurel, 06140 Vence",
-      "offre": "–10 % sur la boutique en ligne avec le code CALENDRIER.",
+      "offre": "–10 % sur la boutique en ligne\navec le code CALENDRIER.",
       "conditions": "Valable le 21 décembre 2026 sur la boutique en ligne. Conditions d’exclusion à confirmer.",
       "site": "www.galeriedelapierre.fr",
       "code": "CALENDRIER"
@@ -190,7 +190,7 @@
     },
     {
       "date": "2026-12-23",
-      "commerce": "Taline — cuisine d’Arménie et d’ailleurs",
+      "commerce": "Taline\n— cuisine d’Arménie et d’ailleurs",
       "adresse": "1 rue de l’Hôtel de Ville, 06140 Vence",
       "offre": "1 formule 4 mèzes à emporter offerte sous condition du restaurant",
       "conditions": "Le 23 décembre 2026, selon les conditions fixées par le restaurant.",
