@@ -471,7 +471,7 @@ html,body{min-height:100%;background:#052d23}
   flex:1 1 auto;
   display:flex;
   flex-direction:column;
-  background:linear-gradient(180deg,#043a2c 0%,#06402f 48%,#043a2c 100%);
+  background:#043a2c;
 }
 .christmas-offers .poster-body .offers{
   width:100%;
