@@ -23,21 +23,17 @@
     .review-tools button:focus-visible,.review-tools a:focus-visible{outline:3px solid #bd6f26}
     .review-tools p{font-size:12px;line-height:1.5;margin:12px 0 0;color:#526058}
     .stats{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0}
-    .stat{background:#fff;border:1px solid #d9d0bb;border-radius:10px;padding:10px 12px;font:700 13px Arial,sans-serif}
+    .stat{background:transparent;border:0;padding:4px 0;font:700 13px Arial,sans-serif}
     .review-day{margin:23px 0 28px;border:1px solid #d9d0bb;border-radius:16px;overflow:hidden;background:#fff}
-    .day-top{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:15px;background:#fff}
-    .day-top h2{margin:0;font-size:clamp(19px,4vw,25px);color:#07382b}
-    .day-top .count{font-size:13px;color:#536258}
+    .day-top{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:15px;background:#07382b;color:#fff}
+    .day-top h2{margin:0;font-size:clamp(19px,4vw,25px);color:#fff}
+    .day-top .count{font-size:13px;color:#f2d79d}
     .review-preview{max-width:760px;margin:0 auto;background:#05382b}
     .review-preview .offers{margin:0}
     .review-preview .offer{margin-bottom:16px}
     .review-preview .graphic-date{bottom:5.5%}
     .review-supplement{padding:11px 17px;background:#fcf8ef;display:flex;justify-content:space-between;flex-wrap:wrap;gap:9px}
     .review-supplement a{color:#07382b;font:700 13px Arial,sans-serif}
-    .checks{padding:11px 14px;background:#fff;border-top:1px solid #e5ddcb;font:13px/1.5 Arial,sans-serif}
-    .warning{display:inline-block;color:#7b2f13;background:#fff0df;border:1px solid #e6b986;border-radius:7px;padding:4px 8px;margin:3px 5px 3px 0}
-    .ok{display:inline-block;color:#155b40;background:#e9f6ed;border:1px solid #b5ddc2;border-radius:7px;padding:4px 8px;margin:3px 5px 3px 0}
-    .missing{color:#962b1a!important;font-weight:700}
     .meta{font:12px/1.5 Arial,sans-serif;color:#39453d}
     .meta strong{color:#102e22}
     .meta p{margin:6px 0}
@@ -87,7 +83,7 @@
       <button type="button" id="tout">Tout afficher</button>
       <button type="button" id="imprimer">Imprimer</button>
     </div>
-    <p>Les fiches reprennent les données du calendrier publié. Les avertissements indiquent les renseignements à contrôler.</p>
+    <p>Les fiches reprennent les données du calendrier publié. Seules les adresses déjà renseignées sont affichées.</p>
   </section>
   <div id="stats" class="stats" aria-live="polite"></div>
   <div id="resultat" role="region" aria-label="Offres à contrôler" aria-live="polite"><div class="empty">Chargement des offres…</div></div>
@@ -112,30 +108,20 @@
   function matchOffer(o,q){
     return !q || normalize([o.date,o.commerce,o.adresse,o.offre,o.conditions,o.telephone,o.site,o.code].join(' ')).includes(normalize(q));
   }
-  function flags(o){
-    var list=[];
-    if(!String(o.adresse||'').trim())list.push('Adresse à compléter');
-    if(/à confirmer|sous condition|conditions d.exclusion à confirmer/i.test(String(o.conditions||'')+' '+String(o.offre||'')))list.push('Modalités à confirmer');
-    if(/modalités auprès|conditions auprès|voir les conditions|voir conditions/i.test(String(o.conditions||'')))list.push('Conditions à vérifier');
-    return list;
-  }
   function offerCard(o,i){
-    var f=flags(o);
     var address=String(o.adresse||'').trim();
     var extras='';
     if(o.telephone)extras+='<p><strong>Téléphone :</strong> '+esc(o.telephone)+'</p>';
     if(o.site)extras+='<p><strong>Site / réseau :</strong> '+esc(o.site)+'</p>';
     if(o.code)extras+='<p><strong>Code :</strong> '+esc(o.code)+'</p>';
-    return '<article class="offer"><div class="deco" style="background-image:url(\'assets/deco'+((i%3)+1)+'.webp\')"></div><div class="content">'+
-      '<span class="pill">OFFRE DU CALENDRIER</span>'+
-      '<div class="merchant">'+esc(o.commerce)+'</div>'+
-      '<div class="location'+(address?'':' missing')+'">'+(address?esc(address):'Adresse non renseignée')+'</div>'+
+    return '<article class="offer"><header class="offer-heading"><div class="merchant">'+esc(o.commerce)+'</div>'+
+      (address?'<div class="location">'+esc(address)+'</div>':'')+
+      '</header><div class="offer-body"><div class="deco" style="background-image:url(\'assets/deco'+((i%3)+1)+'.webp\')"></div><div class="content">'+
       '<h2>'+esc(o.offre)+'</h2>'+
       '<p class="detail">'+esc(o.conditions)+'</p>'+
       (o.code?'<p class="fine">Code : <strong>'+esc(o.code)+'</strong></p>':'')+
       '<div class="meta">'+extras+'</div>'+
-      '</div></article>'+
-      '<div class="checks">'+(f.length?f.map(function(v){return '<span class="warning">'+esc(v)+'</span>';}).join(''):'<span class="ok">Aucune information manquante détectée automatiquement</span>')+'</div>';
+      '</div></div></article>';
   }
   function dayBlock(date,dayOffers){
     var isChristmas=date==='2026-12-25';
@@ -157,18 +143,16 @@
     var q=search.value.trim();
     var day=select.value;
     var days=day?[day]:allDays();
-    var found=0,flagged=0,parts=[];
+    var found=0,parts=[];
     for(var i=0;i<days.length;i++){
       var date=days[i];
       if(date==='2026-12-25' && !q){parts.push(dayBlock(date,[]));continue;}
       var list=offers.filter(function(o){return o.date===date&&matchOffer(o,q);});
       if(!list.length)continue;
       found+=list.length;
-      flagged+=list.filter(function(o){return flags(o).length>0;}).length;
       parts.push(dayBlock(date,list));
     }
     stats.innerHTML='<span class="stat">'+found+' offre'+(found>1?'s':'')+' affichée'+(found>1?'s':'')+'</span>'+
-      '<span class="stat">'+flagged+' fiche'+(flagged>1?'s':'')+' à vérifier</span>'+
       '<span class="stat">Calendrier 2026 – lecture seule</span>';
     result.innerHTML=parts.length?parts.join(''):'<div class="empty">Aucune offre ne correspond à la recherche.</div>';
     var u=new URL(window.location.href);
