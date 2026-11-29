@@ -81,9 +81,18 @@
   };
   // Présentation éditoriale : les données originales restent inchangées.
   // Une offre peut contenir plusieurs propositions séparées par des retours à la ligne.
-  const offerMarkup=raw=>{
+  const offerMarkup=(raw,isSerenity=false)=>{
     const lines=String(raw||'').split(/\r?\n/).filter(line=>line.trim());
     return lines.map((line,i)=>{
+      if(isSerenity){
+        if(/^Tarifs affichés\s*:/i.test(line)){
+          return `<span class="offer-line serenity-tariff-intro">${esc(line)}</span>`;
+        }
+        const price=line.match(/^(.*?)\s+(\d+(?:[,.]\d+)?\s*€)\s*\(au lieu de\s+(\d+(?:[,.]\d+)?\s*€)\)([,.]?)$/i);
+        if(price){
+          return `<span class="offer-line serenity-tariff-row"><span class="serenity-service">${esc(price[1])}</span><span class="serenity-price"><strong class="serenity-current-price">${esc(price[2])}</strong><span class="serenity-old-price">au lieu de <s>${esc(price[3])}</s></span></span></span>`;
+        }
+      }
       const escaped=esc(line);
       const emphasized=escaped.replace(/^([–−-]?\s*\d+(?:[,.]\d+)?\s*(?:%|€))(?=\s|$)/,
         '<span class="offer-value">$1</span>');
@@ -95,12 +104,16 @@
     const tel=typeof o.telephone==='string'?o.telephone.split(/[;,]/)[0].trim():'';
     const telHref=tel?'tel:'+tel.replace(/[^+0-9]/g,''):'';
     const href=siteLink(o.site);
-    const name=esc(o.commerce).replace(/\r?\n/g,'<br>'), address=String(o.adresse||'').trim();
+    const isSerenity=o.date==='2026-12-04'&&/^Serenity by Laloux\s*[—–-]\s*Hair Spa$/i.test(o.commerce);
+    const name=isSerenity
+      ?'<span class="serenity-name">Serenity by Laloux</span><span class="serenity-subtitle">Hair Spa</span>'
+      :esc(o.commerce).replace(/\r?\n/g,'<br>');
+    const address=String(o.adresse||'').trim();
     const titleLength=String(o.commerce||'').trim().length;
     const titleSize=titleLength>48?'merchant--very-long':titleLength>28?'merchant--long':'';
-    return `<article class="offer"><header class="offer-heading"><div class="merchant ${titleSize}">${name}</div>${address?`<div class="location">${esc(address)}</div>`:''}</header><div class="offer-body"><div class="deco" style="background-image:url('${asset('deco'+(i%3+1))}')"></div><div class="content">
+    return `<article class="offer${isSerenity?' serenity-card':''}"><header class="offer-heading"><div class="merchant ${titleSize}">${name}</div>${address?`<div class="location">${esc(address)}</div>`:''}</header><div class="offer-body"><div class="deco" style="background-image:url('${asset('deco'+(i%3+1))}')"></div><div class="content">
       ${fictif?'<span class="pill">TEST — OFFRE FICTIVE</span>':''}
-      <h2 class="offer-message">${offerMarkup(o.offre)}</h2>
+      <h2 class="offer-message"> ${offerMarkup(o.offre,isSerenity)}</h2>
       <p class="detail">${esc(o.conditions)}</p>
       ${o.code?`<p class="fine">Code : <strong>${esc(o.code)}</strong></p>`:''}
       <div class="actions">${o.code?`<button type="button" class="btn alt copy" data-code="${esc(o.code)}">Copier le code</button>`:''}
