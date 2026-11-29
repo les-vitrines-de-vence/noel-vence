@@ -271,3 +271,75 @@
   .casa-verde-card .premium-benefit--panel .premium-hero {font-size:clamp(62px,18vw,70px)}
   .casa-verde-card .premium-benefit .premium-benefit-copy {font-size:16px}
 }
+
+/* 3 décembre – Cercle Créatif : mise en valeur du cadeau et de l'atelier.
+   Styles exclusivement locaux, sans changement d'offre ni de fond. */
+.cercle-card .offer-heading {
+  padding:clamp(21px,4.6vw,31px) clamp(12px,3vw,24px) clamp(9px,2vw,16px);
+}
+.cercle-card .merchant {
+  font-size:clamp(24px,6.1vw,38px);
+  line-height:1.14;
+  letter-spacing:.012em;
+}
+.cercle-card .offer-body {
+  padding:clamp(12px,3vw,20px) clamp(18px,4.5vw,35px) clamp(24px,5vw,35px);
+}
+.cercle-card .content {gap:clamp(14px,3.4vw,24px)}
+.cercle-card .offer-message {gap:clamp(8px,2vw,13px)}
+.cercle-card .premium-kicker {
+  margin:0 0 clamp(10px,2.1vw,18px);
+  color:#79501e;
+  font-size:clamp(12px,2.7vw,15px);
+  letter-spacing:.16em;
+}
+.cercle-card .premium-benefit {
+  padding:0 0 clamp(14px,3vw,20px);
+  gap:3px;
+}
+.cercle-card .premium-benefit .premium-hero {
+  font-size:clamp(78px,20vw,120px);
+  line-height:.97;
+  color:#aa4b0c;
+  letter-spacing:-.045em;
+}
+.cercle-card .premium-benefit .premium-benefit-copy {
+  font-size:clamp(20px,5vw,29px);
+  font-weight:850;
+  color:#164b35;
+  letter-spacing:.13em;
+  text-transform:uppercase;
+}
+.cercle-card .premium-description--lead {
+  max-width:32ch;
+  margin:clamp(8px,2vw,13px) auto 0;
+  padding:0;
+  font-size:clamp(16px,3.8vw,20px);
+  font-weight:550;
+  line-height:1.4;
+}
+.cercle-card .premium-description:not(.premium-description--lead) {
+  max-width:28ch;
+  margin:0 auto clamp(9px,2vw,14px);
+  padding:0;
+  color:#164b35;
+  font:700 clamp(21px,5.2vw,30px)/1.28 Georgia,serif;
+  text-wrap:balance;
+}
+.cercle-card .detail {
+  max-width:42ch;
+  margin:0 auto;
+  padding-top:clamp(15px,3.5vw,22px);
+  border-top:1px solid #dfcba8;
+  font-size:clamp(13px,3vw,15px);
+  font-weight:400;
+  line-height:1.6;
+  color:#56483c;
+  white-space:pre-line;
+  text-wrap:pretty;
+}
+@media(max-width:360px) {
+  .cercle-card .offer-body {padding-inline:16px}
+  .cercle-card .premium-benefit .premium-hero {font-size:clamp(65px,20vw,78px)}
+  .cercle-card .premium-description:not(.premium-description--lead) {font-size:clamp(19px,5.1vw,23px)}
+}
