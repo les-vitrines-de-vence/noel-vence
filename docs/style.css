@@ -39,15 +39,51 @@
 .serenity-card .premium-kicker{font-size:clamp(11px,2.5vw,15px);letter-spacing:.13em}
 .serenity-card .offer-message .premium-kicker{border:0;padding:0;color:#79501e}
 
-/* Contact direct du créateur, sur chaque vue publique et en prévisualisation. */
-.creator-contact{width:calc(100% - 24px);max-width:620px;margin:12px auto max(18px,env(safe-area-inset-bottom));padding:clamp(13px,3vw,18px);background:#fffaf0;border:1px solid #d4ae68;border-radius:12px;color:#164b35;text-align:center;display:flex;flex-direction:column;align-items:center;gap:9px;font:600 clamp(13px,3vw,16px)/1.4 Arial,sans-serif}
-.creator-contact-label{display:block;overflow-wrap:anywhere}
-.creator-contact-link{display:inline-flex;align-items:center;justify-content:center;min-height:44px;width:100%;max-width:380px;padding:10px 14px;text-align:center;text-decoration:none;background:#164b35;color:#fffaf0;border-radius:24px;border:1px solid #d4ae68;font:700 clamp(13px,3vw,15px)/1.25 Arial,sans-serif;overflow-wrap:break-word}
-.creator-contact-link:hover{background:#0b3828}
+/* Contact Graphiste 360° : invitation discrète, aucun grand panneau ni fond vert. */
+.creator-contact{
+  width:calc(100% - 32px);
+  max-width:450px;
+  margin:8px auto max(16px,env(safe-area-inset-bottom));
+  padding:5px 4px 10px;
+  background:transparent;
+  border:0;
+  border-radius:0;
+  color:#164b35;
+  text-align:center;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  gap:7px;
+  font:500 clamp(12px,2.7vw,14px)/1.4 Arial,sans-serif;
+}
+.creator-contact-label{display:block;overflow-wrap:break-word}
+.christmas-offers .creator-contact-label{
+  color:#fffaf0;
+  text-shadow:0 1px 4px rgba(0,0,0,.7);
+}
+.creator-contact-link{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  min-height:44px;
+  width:auto;
+  max-width:100%;
+  padding:9px 16px;
+  text-align:center;
+  text-decoration:none;
+  background:#fffaf0;
+  color:#164b35;
+  border:1px solid #d4ae68;
+  border-radius:30px;
+  font:600 clamp(12px,2.6vw,13px)/1.35 Arial,sans-serif;
+  overflow-wrap:break-word;
+}
+.creator-contact-link:hover{background:#fff0d5}
 @media(max-width:360px){
   .editorial-card .premium-benefit .premium-hero{font-size:clamp(28px,8vw,38px)}
   .editorial-card .premium-description{font-size:clamp(15px,4vw,18px)}
-  .creator-contact{width:calc(100% - 20px);padding:12px 10px}
+  .creator-contact{width:calc(100% - 24px);padding:5px 0 10px}
+  .creator-contact-link{padding:9px 11px}
 }
 
 /* Raccord continu du fond de Noël – éléments graphiques existants uniquement. */
