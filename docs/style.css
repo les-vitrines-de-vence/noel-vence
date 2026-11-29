@@ -104,3 +104,86 @@
   border-image-width:min(37.73vw, 286.8px) 0 0 0;
   border-image-repeat:stretch round;
 }
+
+/* 1er décembre — Harmonie Institut : hiérarchie publicitaire sur mesure.
+   Structure, contenu et palette existante conservés ; styles limités à cette offre. */
+.harmonie-card .offer-heading{
+  padding:clamp(19px,4vw,29px) clamp(12px,3vw,24px) 4px;
+}
+.harmonie-card .merchant{
+  font-size:clamp(24px,6.2vw,38px);
+  letter-spacing:.012em;
+  line-height:1.12;
+}
+.harmonie-card .offer-body{
+  padding:clamp(12px,3vw,20px) clamp(18px,4vw,32px) clamp(24px,5vw,36px);
+}
+.harmonie-card .content{gap:clamp(15px,3.6vw,22px)}
+.harmonie-card .offer-message{gap:clamp(12px,2.8vw,19px)}
+.harmonie-card .premium-kicker{
+  margin:2px 0 0;
+  font-size:clamp(12px,2.8vw,15px);
+  letter-spacing:.14em;
+  color:#755329;
+}
+.harmonie-card .premium-benefit{
+  gap:clamp(6px,1.3vw,10px);
+  padding:clamp(9px,2.2vw,14px) 0 clamp(18px,3.8vw,26px);
+}
+.harmonie-card .premium-benefit .premium-hero{
+  font-size:clamp(77px,20vw,118px);
+  line-height:.95;
+  letter-spacing:-.055em;
+  color:#aa4b0c;
+}
+.harmonie-card .premium-benefit .premium-benefit-copy{
+  font-size:clamp(18px,4.25vw,25px);
+  font-weight:850;
+  letter-spacing:.085em;
+  color:#164b35;
+  text-transform:uppercase;
+}
+.harmonie-card .premium-benefit::after{
+  content:"";
+  width:clamp(76px,19vw,116px);
+  height:2px;
+  margin-top:clamp(10px,2vw,15px);
+  border-radius:2px;
+  background:#c4a15c;
+}
+.harmonie-card .premium-description{
+  max-width:31ch;
+  margin:0 auto;
+  padding:0;
+  font-size:clamp(17px,4.3vw,23px);
+  font-weight:650;
+  line-height:1.42;
+  color:#164b35;
+  text-wrap:pretty;
+}
+.harmonie-card .detail{
+  max-width:47ch;
+  margin:0 auto;
+  padding:clamp(10px,2.7vw,16px) 0 0;
+  border-top:1px solid #e2d0b0;
+  font-size:clamp(13px,3.1vw,15px);
+  line-height:1.48;
+  color:#574b3f;
+}
+.harmonie-card .actions{margin-top:0}
+.harmonie-card .actions .btn{
+  min-width:min(225px,100%);
+  min-height:48px;
+  padding:12px 24px;
+  border-radius:999px;
+  background:#76122c;
+  border:1px solid #c9a35e;
+  color:#fffaf0;
+  font-size:clamp(15px,3.6vw,17px);
+  letter-spacing:.035em;
+}
+.harmonie-card .actions .btn:hover{background:#631024}
+@media(max-width:360px){
+  .harmonie-card .offer-body{padding-inline:16px}
+  .harmonie-card .premium-benefit .premium-hero{font-size:clamp(68px,20vw,77px)}
+}
