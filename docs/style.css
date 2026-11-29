@@ -15,3 +15,37 @@
 .pms-card{background:#fffaf0;border:2px solid #d4ae68;box-shadow:none}.pms-card .offer-heading{border-bottom:0;padding-bottom:12px}.pms-card .offer-body{padding:8px clamp(10px,4vw,28px) 22px}.pms-card .offer-message{gap:10px;color:#164b35;line-height:1.2}.pms-card .pms-kicker{font-size:clamp(11px,2.5vw,15px);letter-spacing:.13em;color:#79501e}.pms-card .pms-hero{display:flex;flex-direction:column;align-items:center;gap:2px;width:100%}.pms-card .pms-hero strong{font-size:clamp(64px,16vw,112px);font-weight:900;letter-spacing:-.055em;line-height:.98;color:#b84d00}.pms-card .pms-hero span{font-size:clamp(17px,4.5vw,30px);font-weight:850}.pms-card .pms-loyalty{font-size:clamp(13px,3.3vw,19px)}.pms-card .pms-example{display:flex;flex-direction:column;align-items:center;width:100%;gap:5px;background:#164b35;color:#fffaf0;border-radius:12px;padding:clamp(14px,4vw,25px) 10px;font-size:clamp(13px,3.7vw,20px)}.pms-card .pms-example-label{font-size:12px;letter-spacing:.13em;color:#f4cc7b}.pms-card .pms-equals{font-size:20px;line-height:1}.pms-card .pms-example strong{font-size:clamp(44px,12vw,76px);line-height:1;color:#f4cc7b;font-weight:900}.pms-card .pms-slogan{font:700 clamp(16px,4vw,24px)/1.35 Georgia,serif}.pms-card .detail{font-size:clamp(12px,2.8vw,14px);line-height:1.45;color:#514436}
 @media(max-width:420px){.poster-body{padding-inline:12px}.offer-heading{padding-inline:10px}.offer-body{padding-inline:12px}.poster-date{font-size:clamp(11px,3.1vw,15px)}}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+
+/* Présentation premium commune aux 27 offres : mêmes principes graphiques que Papeterie. */
+.editorial-card{background:#fffaf0;border:2px solid #d4ae68;box-shadow:none}
+.editorial-card .offer-heading{padding-bottom:clamp(12px,2.8vw,18px);border-bottom:0}
+.editorial-card .offer-body{padding-top:8px}
+.editorial-card .offer-message{gap:clamp(8px,2.4vw,15px);line-height:1.26;color:#164b35}
+.premium-kicker{display:block;font:700 clamp(11px,2.5vw,15px)/1.3 Arial,sans-serif;color:#79501e;letter-spacing:.13em;text-transform:uppercase;margin-bottom:clamp(4px,1vw,9px)}
+.premium-line{display:block;max-width:100%;width:100%;text-align:center;overflow-wrap:break-word}
+.editorial-card .premium-line+.premium-line{border-top:0;padding-top:0}
+.premium-benefit{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:clamp(4px,1.2vw,8px);padding:clamp(11px,2.4vw,17px) 5px}
+.premium-benefit .premium-hero{display:block;font:900 clamp(30px,8vw,67px)/1.06 Arial,sans-serif;color:#b84d00;letter-spacing:-.038em;overflow-wrap:anywhere;text-wrap:balance}
+.premium-benefit .premium-benefit-copy{display:block;font:700 clamp(16px,4vw,24px)/1.3 Arial,sans-serif;color:#164b35;text-wrap:pretty}
+.premium-benefit--panel{background:#164b35;border-radius:12px;padding:clamp(15px,3.5vw,24px) 10px;color:#fffaf0}
+.premium-benefit--panel .premium-hero{color:#f4cc7b;font-size:clamp(28px,7vw,57px)}
+.premium-benefit--panel .premium-benefit-copy,.premium-benefit--panel .premium-inline-value,.premium-benefit--panel .premium-gift{color:#fffaf0}
+.premium-description{display:block;color:#164b35;font:700 clamp(16px,4vw,23px)/1.35 Arial,sans-serif;padding:0 clamp(2px,1.5vw,12px);text-wrap:pretty}
+.premium-description--lead{font-size:clamp(21px,4.8vw,29px);padding:clamp(9px,2vw,15px) 4px}
+.premium-inline-value{color:#b84d00;font-size:1.15em;white-space:normal}
+.premium-gift{font-weight:850;color:#b84d00}
+.editorial-card .detail{font-size:clamp(12px,2.8vw,14px);line-height:1.45;color:#514436}
+.editorial-card .fine strong{font-weight:900;color:#8e263e}
+.serenity-card .premium-kicker{font-size:clamp(11px,2.5vw,15px);letter-spacing:.13em}
+.serenity-card .offer-message .premium-kicker{border:0;padding:0;color:#79501e}
+
+/* Contact direct du créateur, sur chaque vue publique et en prévisualisation. */
+.creator-contact{width:calc(100% - 24px);max-width:620px;margin:12px auto max(18px,env(safe-area-inset-bottom));padding:clamp(13px,3vw,18px);background:#fffaf0;border:1px solid #d4ae68;border-radius:12px;color:#164b35;text-align:center;display:flex;flex-direction:column;align-items:center;gap:9px;font:600 clamp(13px,3vw,16px)/1.4 Arial,sans-serif}
+.creator-contact-label{display:block;overflow-wrap:anywhere}
+.creator-contact-link{display:inline-flex;align-items:center;justify-content:center;min-height:44px;width:100%;max-width:380px;padding:10px 14px;text-align:center;text-decoration:none;background:#164b35;color:#fffaf0;border-radius:24px;border:1px solid #d4ae68;font:700 clamp(13px,3vw,15px)/1.25 Arial,sans-serif;overflow-wrap:break-word}
+.creator-contact-link:hover{background:#0b3828}
+@media(max-width:360px){
+  .editorial-card .premium-benefit .premium-hero{font-size:clamp(28px,8vw,38px)}
+  .editorial-card .premium-description{font-size:clamp(15px,4vw,18px)}
+  .creator-contact{width:calc(100% - 20px);padding:12px 10px}
+}
