@@ -581,3 +581,22 @@ html,body{min-height:100%;background:#052d23}
   .christmas-offers .poster-body .serenity-card .serenity-price{gap:2px 8px}
   .christmas-offers .poster-body .serenity-card .merchant .serenity-subtitle{font-size:.74em}
 }
+
+/* Prototype publicitaire Papeterie Multi-Services — 12 décembre, sans image ajoutée. */
+.christmas-offers .poster-body .pms-card{background:#fffaf0;border:2px solid #d4ae68;box-shadow:none}
+.christmas-offers .poster-body .pms-card .offer-heading{border-bottom:0;padding-bottom:12px}
+.christmas-offers .poster-body .pms-card .offer-heading::after{display:none}
+.christmas-offers .poster-body .pms-card .offer-body{padding:8px clamp(12px,4vw,28px) 22px}
+.christmas-offers .poster-body .pms-card .offer-body .content .offer-message{gap:10px;color:#164b35;line-height:1.2}
+.pms-card .pms-kicker{font-size:clamp(11px,2.5vw,15px);letter-spacing:.13em;color:#79501e}
+.pms-card .pms-hero{display:flex;flex-direction:column;align-items:center;gap:2px;width:100%}
+.pms-card .pms-hero strong{font-size:clamp(64px,16vw,112px);font-weight:900;letter-spacing:-.055em;line-height:.98;color:#b84d00}
+.pms-card .pms-hero span{font-size:clamp(17px,4.5vw,30px);font-weight:850}
+.pms-card .pms-loyalty{font-size:clamp(13px,3.3vw,19px)}
+.pms-card .pms-example{display:flex;flex-direction:column;align-items:center;width:100%;gap:5px;background:#164b35;color:#fffaf0;border-radius:12px;padding:clamp(14px,4vw,25px) 10px;font-size:clamp(13px,3.7vw,20px)}
+.pms-card .pms-example-label{font-size:12px;letter-spacing:.13em;color:#f4cc7b}
+.pms-card .pms-equals{font-size:20px;line-height:1}
+.pms-card .pms-example strong{font-size:clamp(44px,12vw,76px);line-height:1;color:#f4cc7b;font-weight:900}
+.pms-card .pms-slogan{font:700 clamp(16px,4vw,24px)/1.35 Georgia,serif}
+.christmas-offers .poster-body .pms-card .offer-body .content p.detail{font-size:clamp(12px,2.8vw,14px);line-height:1.45;color:#514436}
+.christmas-offers .poster-body .pms-card .actions .btn{background:#164b35}
