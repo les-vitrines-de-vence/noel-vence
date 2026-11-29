@@ -49,3 +49,22 @@
   .editorial-card .premium-description{font-size:clamp(15px,4vw,18px)}
   .creator-contact{width:calc(100% - 20px);padding:12px 10px}
 }
+
+/* Raccord continu du fond de Noël – éléments graphiques existants uniquement. */
+/* Le haut et le bas gardent leur hauteur native ; la bande centrale du visuel
+   se répète verticalement sans étirer les éléments originaux ni ajouter de fond vert. */
+.christmas-offers{
+  background:none;
+}
+.christmas-offers::before{
+  content:"";
+  position:absolute;
+  inset:0;
+  pointer-events:none;
+  z-index:-1;
+  border:0 solid transparent;
+  border-image-source:url('assets/fond-offres.webp');
+  border-image-slice:355 0 160 0 fill;
+  border-image-width:min(37.73vw, 286.8px) 0 min(17.01vw, 129.3px) 0;
+  border-image-repeat:stretch round;
+}
