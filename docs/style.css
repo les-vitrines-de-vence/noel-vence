@@ -501,3 +501,83 @@ html,body{min-height:100%;background:#052d23}
     overflow-wrap:break-word;
   }
 }
+
+/* Présentation CSS spécifique Serenity by Laloux, 4 décembre.
+   Titres et prix mis en forme sans retoucher les données de l'offre. */
+.christmas-offers .poster-body .serenity-card .offer-heading .merchant{
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  gap:clamp(2px,0.6vw,5px);
+}
+.christmas-offers .poster-body .serenity-card .merchant .serenity-name{
+  display:block;
+  font-size:1em;
+  line-height:1.13;
+}
+.christmas-offers .poster-body .serenity-card .merchant .serenity-subtitle{
+  display:block;
+  font-size:.72em;
+  font-weight:700;
+  line-height:1.2;
+  letter-spacing:.075em;
+}
+.christmas-offers .poster-body .serenity-card .offer-body .content .offer-message{
+  gap:clamp(10px,2vw,16px);
+}
+.christmas-offers .poster-body .serenity-card .offer-message .offer-line--lead{
+  font-size:clamp(21px,4.7vw,30px);
+  line-height:1.3;
+  padding-bottom:clamp(11px,2.4vw,16px);
+  border-bottom:1px solid #dcccb5;
+}
+.christmas-offers .poster-body .serenity-card .offer-message .serenity-tariff-intro{
+  display:none;
+}
+.christmas-offers .poster-body .serenity-card .offer-message .serenity-tariff-row{
+  width:100%;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  gap:3px;
+  padding:0;
+  border:0;
+  line-height:1.3;
+}
+.christmas-offers .poster-body .serenity-card .offer-message .serenity-tariff-row+.serenity-tariff-row{
+  padding-top:clamp(4px,1vw,8px);
+  border:0;
+}
+.christmas-offers .poster-body .serenity-card .serenity-service{
+  color:#683248;
+  font-weight:600;
+  font-size:clamp(17px,3.8vw,23px);
+}
+.christmas-offers .poster-body .serenity-card .serenity-price{
+  display:flex;
+  flex-wrap:wrap;
+  align-items:baseline;
+  justify-content:center;
+  gap:3px clamp(8px,1.8vw,13px);
+}
+.christmas-offers .poster-body .serenity-card .serenity-current-price{
+  color:#8e263e;
+  font-size:clamp(24px,5.7vw,34px);
+  line-height:1.2;
+  font-weight:800;
+}
+.christmas-offers .poster-body .serenity-card .serenity-old-price{
+  color:#776759;
+  font-size:clamp(13px,2.9vw,17px);
+  line-height:1.3;
+  font-weight:400;
+}
+.christmas-offers .poster-body .serenity-card .serenity-old-price s{
+  text-decoration-thickness:1px;
+  text-decoration-color:#998a7a;
+}
+@media(max-width:420px){
+  .christmas-offers .poster-body .serenity-card .offer-body .content .offer-message{gap:12px}
+  .christmas-offers .poster-body .serenity-card .serenity-price{gap:2px 8px}
+  .christmas-offers .poster-body .serenity-card .merchant .serenity-subtitle{font-size:.74em}
+}
