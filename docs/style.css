@@ -548,3 +548,81 @@
   .golden-souls-card .premium-benefit .premium-hero {font-size:clamp(61px,18vw,74px)}
   .golden-souls-card .premium-benefit .premium-benefit-copy {font-size:clamp(19px,5vw,23px)}
 }
+
+/* 6 décembre — NOOK COFFEE. Composition éditoriale exclusive : aucun fond ajouté. */
+.nook-card {
+  background:#fffaf0;
+  border:2px solid #d4ae68;
+}
+.nook-card .offer-heading {
+  padding:clamp(21px,4.7vw,32px) clamp(12px,3vw,24px) clamp(12px,2.8vw,19px);
+}
+.nook-card .merchant {
+  color:#07382c;
+  font-size:clamp(25px,6.2vw,39px);
+  letter-spacing:.025em;
+  line-height:1.1;
+}
+.nook-card .location {
+  margin-top:clamp(9px,2.3vw,15px);
+}
+.nook-card .offer-body {
+  padding:clamp(8px,2vw,15px) clamp(17px,4.4vw,34px) clamp(25px,5.3vw,38px);
+}
+.nook-card .content {gap:clamp(22px,5vw,34px)}
+.nook-card .offer-message {gap:0}
+.nook-card .premium-kicker {
+  margin:0 0 clamp(21px,4.7vw,35px);
+  font-size:clamp(11px,2.7vw,15px);
+  color:#79501e;
+  letter-spacing:.16em;
+}
+.nook-card .nook-main {
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  gap:clamp(2px,.8vw,6px);
+}
+.nook-card .nook-cookie-hero {
+  display:flex;
+  align-items:baseline;
+  justify-content:center;
+  gap:clamp(7px,1.7vw,13px);
+  color:#aa4b0c;
+  white-space:nowrap;
+  max-width:100%;
+  font:800 clamp(46px,10vw,75px)/1.08 Georgia,serif;
+  letter-spacing:-.045em;
+}
+.nook-card .nook-number,
+.nook-card .nook-cookie {font:inherit}
+.nook-card .nook-gift {
+  display:block;
+  color:#84283e;
+  font:800 clamp(22px,4.7vw,32px)/1.2 Arial,sans-serif;
+  letter-spacing:.18em;
+}
+.nook-card .nook-with {
+  display:block;
+  max-width:28ch;
+  margin:clamp(18px,4.1vw,30px) auto clamp(5px,1vw,8px);
+  padding-top:clamp(16px,3.5vw,24px);
+  border-top:1px solid #d8bd90;
+  color:#164b35;
+  font:700 clamp(19px,4.4vw,28px)/1.35 Georgia,serif;
+  text-wrap:balance;
+}
+.nook-card .detail {
+  max-width:42ch;
+  margin:0 auto;
+  color:#56483c;
+  font-size:clamp(13px,3vw,16px);
+  line-height:1.55;
+  text-wrap:pretty;
+}
+@media(max-width:360px) {
+  .nook-card .offer-body {padding-inline:13px}
+  .nook-card .nook-cookie-hero {font-size:clamp(40px,12.7vw,46px);gap:7px}
+  .nook-card .nook-gift {font-size:clamp(19px,5.6vw,22px)}
+  .nook-card .nook-with {font-size:clamp(18px,5.1vw,19px)}
+}
