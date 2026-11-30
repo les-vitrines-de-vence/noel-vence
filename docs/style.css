@@ -956,3 +956,9 @@
 .arbona-card .premium-kicker{margin-bottom:0}
 .arbona-card .premium-benefit{padding-top:0;margin-top:0}
 .arbona-card .offer-message{gap:8px}
+
+/* 21 décembre — Galerie de la Pierre, offre en ligne */
+.galerie-web-card .fine{border:1px solid #d4ae68;border-radius:8px;padding:12px 16px;margin:0 auto;color:#164b35;font-size:clamp(15px,4vw,22px);text-align:center}
+.galerie-web-card .fine strong{display:block;color:#84283e;letter-spacing:.08em;margin-top:4px}
+.galerie-web-card .offer-message{gap:9px}
+.galerie-web-card .actions{gap:10px}
