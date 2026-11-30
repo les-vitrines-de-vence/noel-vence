@@ -876,3 +876,20 @@
 .christmas-offers .creator-contact-description {color:#fffaf0}
 .christmas-offers .creator-contact-brand {color:#f4cc7b}
 .creator-contact .creator-contact-link {font-size:clamp(12px,3vw,15px);line-height:1.35;min-height:44px;display:inline-flex;align-items:center;justify-content:center;padding:9px 18px;max-width:100%;width:auto}
+
+/* 15 décembre — Marianne, Au Cœur d’une Artis’Âme. */
+.marianne-card {background:#fffaf0;border:2px solid #d4ae68}
+.marianne-card .offer-heading {padding:clamp(20px,5vw,32px) 12px 10px}
+.marianne-card .merchant {font:700 clamp(24px,6vw,38px)/1.15 Georgia,serif;color:#07382c;text-wrap:balance}
+.marianne-card .marianne-name,.marianne-card .marianne-subtitle {display:block}
+.marianne-card .marianne-subtitle {font-size:.67em;margin-top:7px;letter-spacing:.015em}
+.marianne-card .offer-body {padding:12px clamp(15px,4vw,32px) 26px}
+.marianne-card .content {gap:clamp(16px,4vw,26px)}
+.marianne-card .offer-message {gap:12px}
+.marianne-card .premium-kicker {font-size:clamp(11px,2.7vw,15px);letter-spacing:.15em;margin-bottom:8px}
+.marianne-card .premium-description {font:600 clamp(17px,4.2vw,25px)/1.4 Georgia,serif;color:#164b35;text-wrap:balance;max-width:32ch;margin:0 auto;padding:0}
+.marianne-card .premium-benefit {border-top:1px solid #d7c29d;padding:18px 0 0;gap:8px}
+.marianne-card .premium-benefit .premium-hero {font:800 clamp(65px,19vw,112px)/1 Georgia,serif;color:#aa4b0c;letter-spacing:-.045em;white-space:nowrap}
+.marianne-card .premium-benefit .premium-benefit-copy {font:700 clamp(19px,4.8vw,29px)/1.3 Georgia,serif;color:#164b35;text-wrap:balance}
+.marianne-card .detail {border-top:1px solid #d7c29d;padding-top:15px;font-size:clamp(13px,3.2vw,16px);font-weight:700;line-height:1.5;color:#79501e;margin:0 auto;text-wrap:balance}
+.marianne-card .actions .btn {min-height:46px;padding:12px 22px}
