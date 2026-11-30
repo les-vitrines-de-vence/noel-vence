@@ -6,5 +6,6 @@
     {
       "binding": "DB"
     }
-  ]
+  ],
+  "keep_vars": true
 }
