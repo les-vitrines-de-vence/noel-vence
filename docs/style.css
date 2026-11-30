@@ -977,3 +977,7 @@
 /* 24 décembre — L’Artisanat Avance */
 .artisanat-card .offer-message{gap:10px}
 .artisanat-card .galerie-copy{max-width:26ch;margin:auto;text-wrap:balance}
+
+/* Accueil uniquement : reflet du pavé original, fondu vers le fond crème. */
+.app:has(> .full-image + .mode-caption) > .full-image::after{content:"";display:block;width:100%;height:clamp(36px,11vw,84px);background:url('assets/accueil.webp') center bottom / 100% auto no-repeat;transform:scaleY(-1);opacity:.85;-webkit-mask-image:linear-gradient(to top,#000 0%,transparent 100%);mask-image:linear-gradient(to top,#000 0%,transparent 100%);pointer-events:none}
+.app:has(> .full-image + .mode-caption) > .full-image .overlay-button{top:auto;bottom:calc(clamp(36px,11vw,84px) + (100% - clamp(36px,11vw,84px)) * .095);height:calc((100% - clamp(36px,11vw,84px)) * .07)}
