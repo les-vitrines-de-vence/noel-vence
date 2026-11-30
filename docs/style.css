@@ -1011,3 +1011,6 @@
 
 /* Accueil : reflet recadré verticalement, sans déformation. */
 .home-reflection{aspect-ratio:auto;min-height:0;padding-top:clamp(20px,5vw,38px);padding-bottom:clamp(30px,8vw,60px);justify-content:flex-start;background-size:100% 100%,100% auto;background-position:center top}
+
+/* 8 décembre : supprimer les traits séparateurs internes de la Coquetterie uniquement. */
+.coquetterie-card .offer-heading,.coquetterie-card .coq-minimum,.coquetterie-card .detail,.coquetterie-card .offer-line+.offer-line{border-top:0;border-bottom:0}
