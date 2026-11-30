@@ -993,3 +993,8 @@
 .app:has(> .qr-image) > .creator-contact{color:#fffaf0;background:transparent;padding:20px 12px 32px}
 .app:has(> .qr-image) .creator-contact-label,.app:has(> .qr-image) .creator-contact-description{color:#fffaf0}
 .app:has(> .qr-image) .creator-contact-brand{color:#f4cc7b}
+
+/* Raccord fondu exclusivement sur la zone basse sans texte du visuel QR. */
+.app:has(> .qr-image) > .qr-image{background:transparent}
+.app:has(> .qr-image) > .qr-image img{-webkit-mask-image:linear-gradient(to bottom,#000 0%,#000 85%,transparent 100%);mask-image:linear-gradient(to bottom,#000 0%,#000 85%,transparent 100%)}
+.app:has(> .qr-image){background-size:100% auto;background-position:center bottom;background-repeat:no-repeat}
