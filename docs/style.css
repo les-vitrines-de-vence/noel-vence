@@ -928,3 +928,15 @@
 .lm-card .detail{border-top:1px solid #d7c29d;padding-top:15px;font-size:clamp(12px,3vw,15px);line-height:1.5}
 .caroline-card .caroline-name,.caroline-card .caroline-subtitle{display:block}
 .caroline-card .caroline-subtitle{font:600 clamp(14px,3.7vw,21px)/1.35 Arial,sans-serif;margin-top:8px;text-transform:none;text-wrap:balance}
+
+/* 19 décembre — Galerie de la Pierre */
+.galerie-pierre-card .offer-heading{padding:clamp(22px,5vw,34px) 12px 10px}
+.galerie-pierre-card .merchant{font:700 clamp(23px,5.8vw,37px)/1.18 Georgia,serif;color:#07382c;text-wrap:balance}
+.galerie-pierre-card .offer-body{padding:12px clamp(16px,4vw,32px) 28px}
+.galerie-pierre-card .offer-message{gap:12px}
+.galerie-pierre-card .premium-kicker{font-size:clamp(11px,2.7vw,15px);letter-spacing:.15em;margin-bottom:5px}
+.galerie-pierre-card .galerie-slogan{font:italic 600 clamp(19px,4.8vw,28px)/1.35 Georgia,serif;color:#164b35;max-width:24ch;margin:auto;text-wrap:balance}
+.galerie-pierre-card .galerie-ornament{display:block;width:42%;height:1px;background:#d4ae68;margin:6px auto}
+.galerie-pierre-card .galerie-remise{font:700 clamp(66px,19vw,112px)/1 Georgia,serif;color:#aa4b0c;letter-spacing:-.04em;white-space:nowrap}
+.galerie-pierre-card .galerie-copy{font:700 clamp(19px,4.8vw,29px)/1.3 Georgia,serif;color:#164b35}
+.galerie-pierre-card .detail{border-top:1px solid #d7c29d;padding-top:15px;font-size:clamp(12px,3vw,15px);line-height:1.5;text-wrap:balance}
