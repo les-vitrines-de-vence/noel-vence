@@ -666,3 +666,104 @@
   .delphine-card .delphine-hero {font-size:clamp(30px,8.4vw,34px)}
   .delphine-card .delphine-free {font-size:clamp(26px,7.2vw,29px)}
 }
+
+/* 8 décembre — La Coquetterie Vençoise : cadeau et montant minimum. */
+.coquetterie-card,.bonheur-card {background:#fffaf0;border:2px solid #d4ae68}
+.coquetterie-card .offer-heading,.bonheur-card .offer-heading {
+  padding:clamp(18px,4vw,28px) clamp(12px,3vw,23px) clamp(11px,2.5vw,17px);
+}
+.coquetterie-card .merchant,.bonheur-card .merchant {
+  font-size:clamp(19px,4.9vw,32px);
+  line-height:1.18;
+  letter-spacing:.005em;
+  color:#07382c;
+  text-wrap:balance;
+}
+.coquetterie-card .location {margin-top:clamp(8px,2vw,14px)}
+.coquetterie-card .offer-body,.bonheur-card .offer-body {
+  padding:clamp(11px,2.5vw,18px) clamp(15px,4vw,29px) clamp(22px,5.1vw,36px);
+}
+.coquetterie-card .content,.bonheur-card .content {gap:clamp(17px,4vw,28px)}
+.coquetterie-card .offer-message,.bonheur-card .offer-message {gap:0}
+.coquetterie-card .premium-kicker,.bonheur-card .premium-kicker {
+  margin:0 0 clamp(20px,4.8vw,34px);color:#79501e;
+  font-size:clamp(11px,2.7vw,15px);letter-spacing:.15em;
+}
+.coquetterie-card .coq-main {
+  display:flex;flex-direction:column;align-items:center;
+  gap:clamp(1px,.5vw,4px);width:100%;
+}
+.coquetterie-card .coq-object {
+  color:#164b35;font:700 clamp(24px,5.7vw,36px)/1.16 Georgia,serif;
+  text-wrap:balance;
+}
+.coquetterie-card .coq-gift {
+  color:#b04c0a;font:800 clamp(43px,10vw,69px)/1.06 Georgia,serif;
+  letter-spacing:-.035em;
+}
+.coquetterie-card .coq-minimum {
+  display:block;width:100%;margin:clamp(18px,4vw,27px) auto 0;
+  padding:clamp(14px,3.2vw,22px) 0 0;border-top:1px solid #ddc7a0;
+  color:#164b35;font:700 clamp(18px,4.2vw,25px)/1.4 Arial,sans-serif;
+}
+.coquetterie-card .coq-minimum strong {
+  color:#aa4b0c;font:800 clamp(29px,6.9vw,43px)/1.08 Georgia,serif;
+  white-space:nowrap;
+}
+.coquetterie-card .coq-eligibility {
+  max-width:32ch;margin:clamp(16px,3.4vw,24px) auto 0;
+  color:#164b35;font:600 clamp(17px,3.8vw,23px)/1.42 Arial,sans-serif;
+  text-wrap:balance;
+}
+.coquetterie-card .coq-value {
+  margin:clamp(7px,1.5vw,12px) auto 0;
+  color:#6a5948;font:400 clamp(13px,2.9vw,16px)/1.45 Arial,sans-serif;
+}
+.coquetterie-card .coq-value strong {color:#9d440b;font-weight:800;white-space:nowrap}
+.coquetterie-card .detail,.bonheur-card .detail {
+  max-width:44ch;margin:0 auto;padding-top:clamp(12px,2.7vw,19px);
+  border-top:1px solid #ddc7a0;
+  color:#514436;font:400 clamp(13px,3vw,16px)/1.55 Arial,sans-serif;
+  text-wrap:pretty;
+}
+
+/* 8 décembre — Les Créations du Bonheur : réduction, code et lien d'achat. */
+.bonheur-card .offer-heading {padding-bottom:clamp(9px,2vw,14px)}
+.bonheur-card .premium-kicker {margin-bottom:clamp(13px,3.3vw,22px)}
+.bonheur-card .bonheur-discount {
+  display:block;color:#aa4b0c;
+  font:850 clamp(69px,17vw,109px)/1 Arial,sans-serif;letter-spacing:-.055em;
+}
+.bonheur-card .bonheur-scope {
+  max-width:27ch;margin:clamp(8px,2vw,15px) auto 0;
+  color:#164b35;font:700 clamp(19px,4.5vw,29px)/1.33 Georgia,serif;
+  text-wrap:balance;
+}
+.bonheur-card .bonheur-code {
+  display:flex;flex-direction:column;align-items:center;justify-content:center;
+  gap:clamp(4px,1vw,7px);
+  margin:clamp(23px,5vw,35px) auto clamp(2px,.8vw,6px);
+  padding:clamp(12px,3vw,19px) clamp(12px,3vw,20px) 0;
+  border-top:1px solid #d4ae68;
+  color:#79501e;
+}
+.bonheur-card .bonheur-code>span:first-child {
+  font:600 clamp(13px,3vw,17px)/1.3 Arial,sans-serif;
+}
+.bonheur-card .bonheur-code strong {
+  color:#84283e;font:850 clamp(32px,8vw,52px)/1.1 Arial,sans-serif;
+  letter-spacing:.06em;overflow-wrap:anywhere;
+}
+.bonheur-card .bonheur-period {display:none}
+.bonheur-card .actions {gap:clamp(7px,2vw,12px)}
+.bonheur-card .actions .btn {min-height:46px;padding-inline:clamp(11px,2.8vw,19px)}
+@media(max-width:360px) {
+  .coquetterie-card .offer-heading,.bonheur-card .offer-heading {padding-inline:10px}
+  .coquetterie-card .offer-body,.bonheur-card .offer-body {padding-inline:12px}
+  .coquetterie-card .merchant,.bonheur-card .merchant {font-size:clamp(18px,5.3vw,20px)}
+  .coquetterie-card .coq-object {font-size:clamp(22px,6.5vw,25px)}
+  .coquetterie-card .coq-gift {font-size:clamp(40px,12vw,46px)}
+  .bonheur-card .bonheur-discount {font-size:clamp(63px,19vw,73px)}
+  .bonheur-card .bonheur-code strong {font-size:clamp(28px,9vw,35px)}
+  .bonheur-card .actions .btn {font-size:12px;padding-inline:10px}
+}
