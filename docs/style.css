@@ -867,3 +867,12 @@
 .nutrition-card .nutrition-old {font:400 clamp(15px,3.6vw,20px)/1.4 Arial,sans-serif;color:#514436}
 .nutrition-card .detail {border-top:1px solid #d7c29d;padding-top:15px;font-size:clamp(12px,3vw,15px);line-height:1.5;margin:0 auto}
 .christmas-offers:has(.nutrition-card) .creator-contact-link {font-size:clamp(11px,2.8vw,14px);line-height:1.35}
+
+/* Contact Graphiste 360° — toutes les journées, sans modifier les offres. */
+.creator-contact {display:flex;flex-direction:column;align-items:center;gap:8px;text-align:center}
+.creator-contact .creator-contact-label {font-size:clamp(14px,3.5vw,18px);font-weight:700}
+.creator-contact-description {display:block;max-width:38ch;font-size:clamp(12px,3vw,15px);line-height:1.45;text-wrap:balance}
+.creator-contact-brand {display:block;font:700 clamp(20px,5vw,28px)/1.2 Georgia,serif}
+.christmas-offers .creator-contact-description {color:#fffaf0}
+.christmas-offers .creator-contact-brand {color:#f4cc7b}
+.creator-contact .creator-contact-link {font-size:clamp(12px,3vw,15px);line-height:1.35;min-height:44px;display:inline-flex;align-items:center;justify-content:center;padding:9px 18px;max-width:100%;width:auto}
