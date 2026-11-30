@@ -1008,3 +1008,6 @@
 /* QR : réduire le vide sous Sans inscription, sans couper le texte. */
 .app:has(> .qr-image) > .qr-image{margin-bottom:clamp(-112px,-21vw,-60px)}
 .app:has(> .qr-image) > .navigation{position:relative;z-index:1}
+
+/* Accueil : reflet recadré verticalement, sans déformation. */
+.home-reflection{aspect-ratio:auto;min-height:0;padding-top:clamp(100px,29vw,220px);padding-bottom:clamp(30px,8vw,60px);justify-content:flex-start;background-size:100% 100%,100% auto;background-position:center top}
