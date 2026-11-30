@@ -978,13 +978,11 @@
 .artisanat-card .offer-message{gap:10px}
 .artisanat-card .galerie-copy{max-width:26ch;margin:auto;text-wrap:balance}
 
-/* Accueil uniquement : reflet du pavé original, fondu vers le fond crème. */
-.app:has(> .full-image + .mode-caption) > .full-image::after{content:"";display:block;width:100%;height:clamp(36px,11vw,84px);background:url('assets/accueil.webp') center bottom / 100% auto no-repeat;transform:scaleY(-1);opacity:.85;-webkit-mask-image:linear-gradient(to top,#000 0%,transparent 100%);mask-image:linear-gradient(to top,#000 0%,transparent 100%);pointer-events:none}
-.app:has(> .full-image + .mode-caption) > .full-image .overlay-button{top:auto;bottom:calc(clamp(36px,11vw,84px) + (100% - clamp(36px,11vw,84px)) * .095);height:calc((100% - clamp(36px,11vw,84px)) * .07)}
 
-/* Accueil : continuité du décor et texte blanc, comme les offres. */
-.app:has(> .full-image + .mode-caption){background:#062e25 url('assets/fond-offres.webp') center bottom / 100% auto no-repeat}
-.app:has(> .full-image + .mode-caption) > .mode-caption{color:#fffaf0;background:#062e25;padding:16px 12px}
-.app:has(> .full-image + .mode-caption) > .creator-contact{color:#fffaf0;background:transparent;padding:20px 12px 32px}
-.app:has(> .full-image + .mode-caption) > .creator-contact .creator-contact-label,.app:has(> .full-image + .mode-caption) > .creator-contact .creator-contact-description{color:#fffaf0}
-.app:has(> .full-image + .mode-caption) > .creator-contact .creator-contact-brand{color:#f4cc7b}
+/* Accueil : image de reflet fournie, sans transformation. */
+.home-reflection{box-sizing:border-box;aspect-ratio:9/16;background:linear-gradient(to bottom,transparent 0%,rgba(0,12,24,.22) 35%,rgba(0,12,24,.48) 100%),url('assets/reflet-noel.jpeg.PNG') center top / 100% auto no-repeat;background-color:#09243a;display:flex;flex-direction:column;justify-content:center;align-items:center;padding:clamp(18px,5vw,38px) 12px;color:#fffaf0}
+.home-reflection .mode-caption{color:#fffaf0;text-shadow:0 1px 5px #000;background:transparent}
+.home-reflection .creator-contact{color:#fffaf0;background:transparent;text-shadow:0 1px 5px #000}
+.home-reflection .creator-contact-label,.home-reflection .creator-contact-description{color:#fffaf0}
+.home-reflection .creator-contact-brand{color:#f4cc7b}
+.home-reflection .creator-contact-link{text-shadow:none}
