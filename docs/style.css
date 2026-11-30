@@ -966,3 +966,10 @@
 /* 22 décembre — Co’Keit */
 .cokeit-card .offer-message{gap:10px}
 .cokeit-card .galerie-copy{max-width:28ch;margin:auto;text-wrap:balance}
+
+/* 23 décembre — Taline */
+.taline-card .taline-name,.taline-card .taline-subtitle{display:block}
+.taline-card .taline-subtitle{font-size:.65em;margin-top:8px;text-wrap:balance}
+.taline-card .taline-hero{font:700 clamp(32px,9vw,62px)/1.15 Georgia,serif;color:#aa4b0c;white-space:nowrap}
+.taline-card .offer-message{gap:10px}
+.taline-card .galerie-copy{max-width:25ch;margin:auto;text-wrap:balance}
