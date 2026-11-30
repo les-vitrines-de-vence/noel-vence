@@ -962,3 +962,7 @@
 .galerie-web-card .fine strong{display:block;color:#84283e;letter-spacing:.08em;margin-top:4px}
 .galerie-web-card .offer-message{gap:9px}
 .galerie-web-card .actions{gap:10px}
+
+/* 22 décembre — Co’Keit */
+.cokeit-card .offer-message{gap:10px}
+.cokeit-card .galerie-copy{max-width:28ch;margin:auto;text-wrap:balance}
