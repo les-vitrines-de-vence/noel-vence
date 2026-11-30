@@ -973,3 +973,7 @@
 .taline-card .taline-hero{font:700 clamp(32px,9vw,62px)/1.15 Georgia,serif;color:#aa4b0c;white-space:nowrap}
 .taline-card .offer-message{gap:10px}
 .taline-card .galerie-copy{max-width:25ch;margin:auto;text-wrap:balance}
+
+/* 24 décembre — L’Artisanat Avance */
+.artisanat-card .offer-message{gap:10px}
+.artisanat-card .galerie-copy{max-width:26ch;margin:auto;text-wrap:balance}
