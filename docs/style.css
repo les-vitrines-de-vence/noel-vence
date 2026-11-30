@@ -952,3 +952,7 @@
 .arbona-card .premium-benefit .premium-hero{font:800 clamp(65px,19vw,112px)/1 Georgia,serif;color:#aa4b0c;letter-spacing:-.045em;white-space:nowrap}
 .arbona-card .premium-benefit .premium-benefit-copy{font:700 clamp(19px,4.8vw,29px)/1.3 Georgia,serif;color:#164b35;text-wrap:balance}
 .arbona-card .detail{border-top:1px solid #d7c29d;padding-top:15px;font-size:clamp(12px,3vw,15px);line-height:1.5}
+
+.arbona-card .premium-kicker{margin-bottom:0}
+.arbona-card .premium-benefit{padding-top:0;margin-top:0}
+.arbona-card .offer-message{gap:8px}
