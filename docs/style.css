@@ -1014,3 +1014,8 @@
 
 /* 8 décembre : supprimer les traits séparateurs internes de la Coquetterie uniquement. */
 .coquetterie-card .offer-heading,.coquetterie-card .coq-minimum,.coquetterie-card .detail,.coquetterie-card .offer-line+.offer-line{border-top:0;border-bottom:0}
+
+/* Accueil et QR : fin de page sans publicité commerciale. */
+.home-reflection{padding-bottom:clamp(25px,7vw,50px)}
+.app:has(> .qr-image) > .navigation{padding-bottom:32px}
+.christmas-offers > .creator-contact{padding:18px 12px}
