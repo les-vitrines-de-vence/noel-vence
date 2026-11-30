@@ -998,3 +998,9 @@
 .app:has(> .qr-image) > .qr-image{background:transparent}
 .app:has(> .qr-image) > .qr-image img{-webkit-mask-image:linear-gradient(to bottom,#000 0%,#000 85%,transparent 100%);mask-image:linear-gradient(to bottom,#000 0%,#000 85%,transparent 100%)}
 .app:has(> .qr-image){background-size:100% auto;background-position:center bottom;background-repeat:no-repeat}
+
+/* Accueil uniquement : raccord du reflet et lisibilité du contact. */
+.home-reflection{position:relative; margin-top:-1px;justify-content:flex-end;padding-bottom:clamp(35px,10vw,76px);background-image:linear-gradient(to bottom,transparent 0%,transparent 30%,rgba(0,12,24,.25) 55%,rgba(0,12,24,.58) 100%),url('assets/reflet-noel.jpeg.PNG')}
+.app:has(> .home-reflection) > .full-image{z-index:1}
+.app:has(> .home-reflection) > .full-image::after{content:'';position:absolute;left:0;right:0;bottom:-1px;height:clamp(12px,4vw,30px);background:linear-gradient(to bottom,transparent,rgba(32,23,20,.16));pointer-events:none}
+.home-reflection::before{content:'';position:absolute;left:0;right:0;top:0;height:clamp(20px,7vw,50px);background:url('assets/accueil.webp') center bottom / 100% auto no-repeat;transform:scaleY(-1);mask-image:linear-gradient(to top,#000,transparent);-webkit-mask-image:linear-gradient(to top,#000,transparent);pointer-events:none}
