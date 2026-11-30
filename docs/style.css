@@ -986,3 +986,10 @@
 .home-reflection .creator-contact-label,.home-reflection .creator-contact-description{color:#fffaf0}
 .home-reflection .creator-contact-brand{color:#f4cc7b}
 .home-reflection .creator-contact-link{text-shadow:none}
+
+/* Comment ça marche : prolongement du décor, sans bande crème. */
+.app:has(> .qr-image){background:#062e25 url('assets/fond-offres.webp') center bottom / 100% auto no-repeat}
+.app:has(> .qr-image) > .navigation{padding-top:18px;background:transparent}
+.app:has(> .qr-image) > .creator-contact{color:#fffaf0;background:transparent;padding:20px 12px 32px}
+.app:has(> .qr-image) .creator-contact-label,.app:has(> .qr-image) .creator-contact-description{color:#fffaf0}
+.app:has(> .qr-image) .creator-contact-brand{color:#f4cc7b}
