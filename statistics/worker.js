@@ -19,13 +19,14 @@ export default {async fetch(request,env){
    if(day<'2026-12-01'||day>'2026-12-25')return json({error:'period'},400,cors);
    const type=body.type;const id=type==='offer'?String(body.id):'-';
    if(!['visit','offer','contact'].includes(type)|| (type==='offer'&&!offers.some(o=>o.id===id&&o.date===day)))return json({error:'event'},400,cors);
+   await env.DB.prepare("CREATE TABLE IF NOT EXISTS counts (day TEXT NOT NULL, hour INTEGER NOT NULL, type TEXT NOT NULL, offer_id TEXT NOT NULL, n INTEGER NOT NULL DEFAULT 0, PRIMARY KEY(day,hour,type,offer_id));").run();
    await env.DB.prepare('INSERT INTO counts(day,hour,type,offer_id,n) VALUES(?,?,?,?,1) ON CONFLICT(day,hour,type,offer_id) DO UPDATE SET n=n+1').bind(day,hour,type,id).run();
    return json({ok:true},200,cors);
   }catch{return json({error:'unavailable'},503,cors);}
  }
  if(path==='/stats'&&request.method==='GET'){
   if(!env.ADMIN_TOKEN||request.headers.get('Authorization')!=='Bearer '+env.ADMIN_TOKEN)return json({error:'unauthorized'},401);
-  try{const {results}=await env.DB.prepare('SELECT day,hour,type,offer_id,n FROM counts ORDER BY day,hour').all();return json({offers,counts:results});}catch{return json({error:'unavailable'},503);}
+  try{await env.DB.prepare("CREATE TABLE IF NOT EXISTS counts (day TEXT NOT NULL, hour INTEGER NOT NULL, type TEXT NOT NULL, offer_id TEXT NOT NULL, n INTEGER NOT NULL DEFAULT 0, PRIMARY KEY(day,hour,type,offer_id));").run();const {results}=await env.DB.prepare('SELECT day,hour,type,offer_id,n FROM counts ORDER BY day,hour').all();return json({offers,counts:results});}catch{return json({error:'unavailable'},503);}
  }
  return json({error:'not found'},404);
 }};
