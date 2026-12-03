@@ -1045,3 +1045,23 @@
 .offer.serenity-card .actions{gap:8px;flex-wrap:wrap}
 .offer.serenity-card .actions .btn{background:#173d35;color:#fff8e9;border:1px solid #bba273;border-radius:7px;font-size:13px;padding:12px 14px;box-shadow:none}
 .offer.serenity-card .actions .btn.alt{background:#fffdf7;color:#173d35}
+
+
+/* Collection Noël — charte Serenity, sans modifier les compositions propres. */
+.offer:not(.serenity-card){background:#fcf8ef;border:1px solid #bba273;border-radius:20px;overflow:hidden;box-shadow:0 12px 32px #102e2940}
+.offer:not(.serenity-card) .offer-heading{background:#173d35;color:#fff8e9;padding:26px 12px 22px;border-bottom:3px double #cbb58a}
+.offer:not(.serenity-card) .merchant{color:#fff8e9;font-family:Georgia,'Times New Roman',serif;font-weight:400;text-transform:none;letter-spacing:-.025em;line-height:1.15;overflow-wrap:anywhere}
+.offer:not(.serenity-card) .merchant span{color:inherit}
+.offer:not(.serenity-card) .merchant [class$="-subtitle"]{color:#e6d0a6;font-family:system-ui,sans-serif;font-size:.55em;letter-spacing:.12em;text-transform:uppercase;font-weight:600}
+.offer:not(.serenity-card) .location{color:#f4ead8;font-size:13px;margin-top:12px}
+.offer:not(.serenity-card) .offer-body{background:#fcf8ef;padding:20px clamp(12px,4vw,30px)}
+.offer:not(.serenity-card) .content{gap:16px}
+.offer:not(.serenity-card) .premium-kicker,.offer:not(.serenity-card) .pms-kicker{color:#785c34;font-size:11px;letter-spacing:.16em;padding:0;border:0}
+.offer:not(.serenity-card) .premium-benefit{background:#173d35;color:#fff8e9;border:1px solid #bba273;outline:1px solid #d6c39d;outline-offset:-6px;border-radius:12px;padding:22px 12px;width:100%;box-sizing:border-box}
+.offer:not(.serenity-card) .premium-benefit .premium-hero,.offer:not(.serenity-card) .premium-benefit .premium-inline-value{color:#f5dfb6;font-family:Georgia,'Times New Roman',serif;font-weight:400;line-height:1.12;overflow-wrap:anywhere}
+.offer:not(.serenity-card) .premium-benefit .premium-benefit-copy,.offer:not(.serenity-card) .premium-benefit .premium-gift{color:#fff8e9}
+.offer:not(.serenity-card) :is(.bonheur-discount,.galerie-remise,.taline-hero,.delphine-free,.nook-gift,.coq-gift){display:block;background:#173d35;color:#f5dfb6;border:1px solid #bba273;outline:1px solid #d6c39d;outline-offset:-6px;border-radius:12px;padding:20px 10px;width:100%;box-sizing:border-box;font-family:Georgia,'Times New Roman',serif;font-weight:400;line-height:1.15;overflow-wrap:anywhere}
+.offer:not(.serenity-card) .detail{border-top:1px solid #cbb58a;padding-top:13px;color:#49453d;font-size:13px;line-height:1.5}
+.offer:not(.serenity-card) .actions{gap:8px;flex-wrap:wrap}
+.offer:not(.serenity-card) .actions .btn{background:#173d35;color:#fff8e9;border:1px solid #bba273;border-radius:7px;font-size:13px;padding:12px 14px;box-shadow:none}
+.offer:not(.serenity-card) .actions .btn.alt{background:#fffdf7;color:#173d35}
