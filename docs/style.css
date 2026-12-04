@@ -1065,3 +1065,48 @@
 .offer:not(.serenity-card) .actions{gap:8px;flex-wrap:wrap}
 .offer:not(.serenity-card) .actions .btn{background:#173d35;color:#fff8e9;border:1px solid #bba273;border-radius:7px;font-size:13px;padding:12px 14px;box-shadow:none}
 .offer:not(.serenity-card) .actions .btn.alt{background:#fffdf7;color:#173d35}
+
+/* Edition Noël — composition typographique, sans décor photographique synthétique. */
+:root{background:#e8e3d8;color:#173c31;font-family:Arial,Helvetica,sans-serif}
+.app{max-width:760px;background:#faf7ef}
+.editorial-screen{min-height:100svh;display:flex;flex-direction:column}
+.edition-brand{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:22px clamp(20px,5vw,40px);font:700 15px/1.3 Arial,sans-serif;border-bottom:1px solid #c9c1ae;color:#173c31}
+.edition-brand span{font-size:11px;letter-spacing:.1em;text-transform:uppercase;white-space:nowrap}
+.edition-hero{padding:clamp(42px,10vw,90px) clamp(24px,7vw,56px);background:#173c31;color:#faf7ef;flex:1;display:flex;flex-direction:column;justify-content:center;align-items:flex-start}
+.edition-eyebrow{font:700 12px/1.5 Arial,sans-serif;letter-spacing:.15em;text-transform:uppercase;color:#bfa16b;margin:0 0 24px}
+.edition-hero h1,.edition-guide h1{font:400 clamp(48px,12vw,92px)/.99 Georgia,serif;letter-spacing:-.045em;margin:0 0 24px;text-wrap:balance}
+.edition-hero p:not(.edition-eyebrow){font:400 clamp(17px,4vw,23px)/1.55 Arial,sans-serif;max-width:35ch;margin:0 0 28px}
+.edition-cta{display:flex;justify-content:space-between;align-items:center;gap:18px;width:100%;max-width:420px;padding:17px 20px;background:#faf7ef;color:#173c31;border:0;border-radius:2px;font-weight:700;min-height:52px;text-align:left}
+.edition-rule{width:100%;border-top:1px solid #bfa16b;margin:35px 0 25px}
+.edition-hero .edition-note{font-size:14px!important;margin-bottom:0!important}
+.edition-guide{padding:40px clamp(22px,6vw,48px);flex:1}
+.edition-guide h1{font-size:clamp(35px,8vw,60px)}
+.edition-guide .edition-eyebrow{color:#765522}
+.edition-guide ol{padding-left:24px;margin:32px 0}
+.edition-guide li{padding:18px 4px;border-bottom:1px solid #c9c1ae;font-size:18px;line-height:1.45}
+.edition-guide p{line-height:1.5}
+.christmas-offers{background:#faf7ef!important;min-height:100svh}
+.christmas-offers::before{display:none!important}
+.poster-head{aspect-ratio:auto;height:auto;padding-bottom:24px;background:#173c31;color:#faf7ef}
+.poster-head .edition-brand{color:#faf7ef;border-color:#587266}
+.poster-date{position:static;height:auto;margin:24px 20px 10px;color:#e1c28a;font:700 13px/1.5 Arial,sans-serif;text-align:center}
+.poster-head h1{font:400 clamp(30px,7vw,52px)/1.1 Georgia,serif;text-align:center;margin:0 16px}
+.poster-body{padding:24px clamp(12px,4vw,32px);gap:18px}
+.offers{gap:24px}
+.app .offer{border:1px solid #c9c1ae!important;border-radius:2px!important;box-shadow:none!important;background:#fffdf7!important}
+.app .offer .offer-heading{background:#173c31!important;border:0!important;padding:24px 16px!important}
+.app .offer .merchant{color:#fffdf7!important;font-family:Georgia,serif!important;font-weight:400!important;text-transform:none!important;letter-spacing:0!important;line-height:1.15!important}
+.app .offer .location{color:#e8ddc7!important}
+.app .offer .offer-body{padding:24px clamp(15px,4vw,32px)!important}
+.app .offer .premium-kicker{color:#765522!important;letter-spacing:.12em!important}
+.app .offer .detail{color:#48453d!important;font-size:14px!important;line-height:1.6!important}
+.app .offer .premium-benefit,.app .offer .serenity-main{background:transparent!important;border-radius:0!important;border:0!important;color:#173c31!important;box-shadow:none!important}
+.app .offer .premium-hero,.app .offer .serenity-discount{color:#812d3e!important;font-family:Georgia,serif!important;font-weight:400!important}
+.app .offer .premium-benefit-copy,.app .offer .serenity-main-copy,.app .offer .premium-inline-value,.app .offer .premium-gift{color:#173c31!important}
+.app .offer .galerie-ornament{display:none!important}
+.app .btn,.app .creator-contact-link{border-radius:2px!important;min-height:48px;background:#173c31!important;color:#fffdf7!important;border:1px solid #173c31!important;box-shadow:none!important}
+.app .btn.alt{background:#fffdf7!important;color:#173c31!important}
+.app .notice{border:0;border-top:1px solid #c9c1ae;border-radius:0;background:transparent;color:#48453d;font-weight:400}
+.christmas-offers .creator-contact-label,.christmas-offers .creator-contact-description,.christmas-offers .creator-contact-brand{color:#173c31!important;text-shadow:none!important}
+.poster-foot{background:transparent}
+@media(max-width:360px){.edition-brand{font-size:13px;padding:16px}.edition-hero h1{font-size:46px}.poster-body{padding-inline:10px}}
