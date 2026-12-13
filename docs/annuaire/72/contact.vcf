@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+N:;La crêperie bretonne;;;
+FN:La crêperie bretonne
+ORG:La crêperie bretonne
+EMAIL;TYPE=INTERNET,WORK:julien.tournellec@gmail.com
+ADR;TYPE=WORK:;;6 place surian;;;;
+END:VCARD

@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+N:;atelier Marilyn Vergne;;;
+FN:atelier Marilyn Vergne
+ORG:atelier Marilyn Vergne
+TEL;TYPE=WORK,VOICE:+33660397271
+EMAIL;TYPE=INTERNET,WORK:marilynvergne@hotmail.com
+ADR;TYPE=WORK:;;15 rue de l'evêché;;;;
+URL:https://marilynvergne.com
+END:VCARD

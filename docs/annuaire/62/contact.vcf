@@ -1,0 +1,11 @@
+BEGIN:VCARD
+VERSION:3.0
+N:;COKEIT;;;
+FN:COKEIT
+ORG:COKEIT
+TEL;TYPE=WORK,VOICE:+33663605760
+EMAIL;TYPE=INTERNET,WORK:paulinek@cokeit.fr
+ADR;TYPE=WORK:;;8 av. Henri Giraud;Vence;;;
+URL:https://www.cokeit.fr
+URL:https://www.instagram.com/co.keit/
+END:VCARD

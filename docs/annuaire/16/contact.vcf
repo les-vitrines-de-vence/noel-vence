@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+N:;société générale SMC;;;
+FN:société générale SMC
+ORG:société générale SMC
+TEL;TYPE=WORK,VOICE:+33493584161
+EMAIL;TYPE=INTERNET,WORK:christophe.raisin@socgen.com
+ADR;TYPE=WORK:;;10 avenue de la Résistance;Vence;;06140;
+URL:https://www.societegenerale.com
+END:VCARD

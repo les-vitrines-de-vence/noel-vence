@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+N:;Entre mes chocolats;;;
+FN:Entre mes chocolats
+ORG:Entre mes chocolats
+TEL;TYPE=WORK,VOICE:+33981823459
+ADR;TYPE=WORK:;;12 ave marcellin maurel;;;;
+END:VCARD

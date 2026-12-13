@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+N:;golden souls;;;
+FN:golden souls
+ORG:golden souls
+TEL;TYPE=WORK,VOICE:+33699429195
+EMAIL;TYPE=INTERNET,WORK:goldensoulsstore@gmail.com
+ADR;TYPE=WORK:;;6 avenue Marcellin Maurel;Vence;;06140;
+URL:https://golden-souls.com/
+END:VCARD

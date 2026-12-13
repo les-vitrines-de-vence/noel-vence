@@ -1,0 +1,9 @@
+BEGIN:VCARD
+VERSION:3.0
+N:;La nature du lin;;;
+FN:La nature du lin
+ORG:La nature du lin
+TEL;TYPE=WORK,VOICE:+33786119938
+EMAIL;TYPE=INTERNET,WORK:lanaturedulin@gmail.com
+ADR;TYPE=WORK:;;184 chemin des fourches;Vence;;06140;
+END:VCARD
