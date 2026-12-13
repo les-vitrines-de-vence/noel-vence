@@ -1,8 +1,5 @@
-BEGIN:VCARD
-VERSION:3.0
-N:;Entre mes chocolats;;;
-FN:Entre mes chocolats
-ORG:Entre mes chocolats
-TEL;TYPE=WORK,VOICE:+33981823459
-ADR;TYPE=WORK:;;12 ave marcellin maurel;;;;
-END:VCARD
+---
+layout: null
+permalink: /annuaire/03/contact.vcf
+---
+{%- if site.data.annuaire_statuts["03"].actif == true -%}{%- include annuaire-2026/03.vcf -%}{%- else -%}Contact indisponible / Contact unavailable{%- endif -%}

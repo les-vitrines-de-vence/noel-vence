@@ -1,7 +1,5 @@
-BEGIN:VCARD
-VERSION:3.0
-N:;A la Gusto;;;
-FN:A la Gusto
-ORG:A la Gusto
-ADR;TYPE=WORK:;;34 place Anthony Mars;;;;
-END:VCARD
+---
+layout: null
+permalink: /annuaire/84/contact.vcf
+---
+{%- if site.data.annuaire_statuts["84"].actif == true -%}{%- include annuaire-2026/84.vcf -%}{%- else -%}Contact indisponible / Contact unavailable{%- endif -%}

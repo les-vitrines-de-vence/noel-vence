@@ -1,0 +1,9 @@
+BEGIN:VCARD
+VERSION:3.0
+N:;SASU AYO restaurant Taline;;;
+FN:SASU AYO restaurant Taline
+ORG:SASU AYO restaurant Taline
+TEL;TYPE=WORK,VOICE:+33981035997
+EMAIL;TYPE=INTERNET,WORK:talinerestaurant@gmail.com
+ADR;TYPE=WORK:;;1 rue de l'Hôtel de Ville;Vence;;06140;
+END:VCARD

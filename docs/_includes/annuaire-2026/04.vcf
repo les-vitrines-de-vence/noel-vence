@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+N:;Vence Voyage;;;
+FN:Vence Voyage
+ORG:Vence Voyage
+TEL;TYPE=WORK,VOICE:+33493583162
+EMAIL;TYPE=INTERNET,WORK:gbeltrame.vence@selectour.com
+ADR;TYPE=WORK:;;8 place du grand jardin;Vence;;;
+URL:https://www.vence-voyage.com
+END:VCARD

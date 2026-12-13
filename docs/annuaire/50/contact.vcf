@@ -1,7 +1,5 @@
-BEGIN:VCARD
-VERSION:3.0
-N:;Institut Harmonie;;;
-FN:Institut Harmonie
-ORG:Institut Harmonie
-ADR;TYPE=WORK:;;10 avenue marcellin maurel;Vence;;06140;
-END:VCARD
+---
+layout: null
+permalink: /annuaire/50/contact.vcf
+---
+{%- if site.data.annuaire_statuts["50"].actif == true -%}{%- include annuaire-2026/50.vcf -%}{%- else -%}Contact indisponible / Contact unavailable{%- endif -%}

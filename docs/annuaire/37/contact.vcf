@@ -1,7 +1,5 @@
-BEGIN:VCARD
-VERSION:3.0
-N:;Toile de Poulpe;;;
-FN:Toile de Poulpe
-ORG:Toile de Poulpe
-ADR;TYPE=WORK:;;121 chemin des castagniers;;;;
-END:VCARD
+---
+layout: null
+permalink: /annuaire/37/contact.vcf
+---
+{%- if site.data.annuaire_statuts["37"].actif == true -%}{%- include annuaire-2026/37.vcf -%}{%- else -%}Contact indisponible / Contact unavailable{%- endif -%}

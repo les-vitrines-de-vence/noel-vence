@@ -1,7 +1,5 @@
-BEGIN:VCARD
-VERSION:3.0
-N:;Restaurant La Cassolette;;;
-FN:Restaurant La Cassolette
-ORG:Restaurant La Cassolette
-ADR;TYPE=WORK:;;10 bis place clémenceau;;;;
-END:VCARD
+---
+layout: null
+permalink: /annuaire/86/contact.vcf
+---
+{%- if site.data.annuaire_statuts["86"].actif == true -%}{%- include annuaire-2026/86.vcf -%}{%- else -%}Contact indisponible / Contact unavailable{%- endif -%}

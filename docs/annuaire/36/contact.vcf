@@ -1,7 +1,5 @@
-BEGIN:VCARD
-VERSION:3.0
-N:;Dr Smoke;;;
-FN:Dr Smoke
-ORG:Dr Smoke
-ADR;TYPE=WORK:;;32 ave colonel meyere;Vence;;;
-END:VCARD
+---
+layout: null
+permalink: /annuaire/36/contact.vcf
+---
+{%- if site.data.annuaire_statuts["36"].actif == true -%}{%- include annuaire-2026/36.vcf -%}{%- else -%}Contact indisponible / Contact unavailable{%- endif -%}

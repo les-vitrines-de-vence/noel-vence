@@ -1,7 +1,5 @@
-BEGIN:VCARD
-VERSION:3.0
-N:;Sozen;;;
-FN:Sozen
-ORG:Sozen
-ADR;TYPE=WORK:;;217 Av. Emile Hugue;;;;
-END:VCARD
+---
+layout: null
+permalink: /annuaire/74/contact.vcf
+---
+{%- if site.data.annuaire_statuts["74"].actif == true -%}{%- include annuaire-2026/74.vcf -%}{%- else -%}Contact indisponible / Contact unavailable{%- endif -%}

@@ -1,10 +1,5 @@
-BEGIN:VCARD
-VERSION:3.0
-N:;l'atelier Français;;;
-FN:l'atelier Français
-ORG:l'atelier Français
-TEL;TYPE=WORK,VOICE:+33493326457
-EMAIL;TYPE=INTERNET,WORK:bonjour@latelierfrancais.net
-ADR;TYPE=WORK:;;3 place du frêne;;;;
-URL:https://www.latelierfrancais.net
-END:VCARD
+---
+layout: null
+permalink: /annuaire/80/contact.vcf
+---
+{%- if site.data.annuaire_statuts["80"].actif == true -%}{%- include annuaire-2026/80.vcf -%}{%- else -%}Contact indisponible / Contact unavailable{%- endif -%}

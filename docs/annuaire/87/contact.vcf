@@ -1,7 +1,5 @@
-BEGIN:VCARD
-VERSION:3.0
-N:;L'atelier des douceurs;;;
-FN:L'atelier des douceurs
-ORG:L'atelier des douceurs
-ADR;TYPE=WORK:;;36 av.Marcellin Maurel;;;;
-END:VCARD
+---
+layout: null
+permalink: /annuaire/87/contact.vcf
+---
+{%- if site.data.annuaire_statuts["87"].actif == true -%}{%- include annuaire-2026/87.vcf -%}{%- else -%}Contact indisponible / Contact unavailable{%- endif -%}

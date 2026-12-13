@@ -1,7 +1,5 @@
-BEGIN:VCARD
-VERSION:3.0
-N:;Artistic photo;;;
-FN:Artistic photo
-ORG:Artistic photo
-ADR;TYPE=WORK:;;11 avenue marcellin maurel;;;;
-END:VCARD
+---
+layout: null
+permalink: /annuaire/49/contact.vcf
+---
+{%- if site.data.annuaire_statuts["49"].actif == true -%}{%- include annuaire-2026/49.vcf -%}{%- else -%}Contact indisponible / Contact unavailable{%- endif -%}

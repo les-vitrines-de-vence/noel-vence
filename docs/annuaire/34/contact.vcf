@@ -1,7 +1,5 @@
-BEGIN:VCARD
-VERSION:3.0
-N:;Aglaglace;;;
-FN:Aglaglace
-ORG:Aglaglace
-ADR;TYPE=WORK:;;8 place clemenceau;Vence;;;
-END:VCARD
+---
+layout: null
+permalink: /annuaire/34/contact.vcf
+---
+{%- if site.data.annuaire_statuts["34"].actif == true -%}{%- include annuaire-2026/34.vcf -%}{%- else -%}Contact indisponible / Contact unavailable{%- endif -%}

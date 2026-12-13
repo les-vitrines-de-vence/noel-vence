@@ -1,9 +1,5 @@
-BEGIN:VCARD
-VERSION:3.0
-N:;LA VENCE CÉLESTE;;;
-FN:LA VENCE CÉLESTE
-ORG:LA VENCE CÉLESTE
-TEL;TYPE=WORK,VOICE:+33623271240
-EMAIL;TYPE=INTERNET,WORK:florian.ponte@gmail.com
-ADR;TYPE=WORK:;;7 ave marcellin maurel;;;;
-END:VCARD
+---
+layout: null
+permalink: /annuaire/07/contact.vcf
+---
+{%- if site.data.annuaire_statuts["07"].actif == true -%}{%- include annuaire-2026/07.vcf -%}{%- else -%}Contact indisponible / Contact unavailable{%- endif -%}

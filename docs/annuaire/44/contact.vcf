@@ -1,7 +1,5 @@
-BEGIN:VCARD
-VERSION:3.0
-N:;Maison Botamorphose;;;
-FN:Maison Botamorphose
-ORG:Maison Botamorphose
-ADR;TYPE=WORK:;;2 place de l'eveché;Vence;;06140;
-END:VCARD
+---
+layout: null
+permalink: /annuaire/44/contact.vcf
+---
+{%- if site.data.annuaire_statuts["44"].actif == true -%}{%- include annuaire-2026/44.vcf -%}{%- else -%}Contact indisponible / Contact unavailable{%- endif -%}

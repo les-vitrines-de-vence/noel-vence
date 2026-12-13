@@ -1,7 +1,5 @@
-BEGIN:VCARD
-VERSION:3.0
-N:;UTPC Vence Tennis Club;;;
-FN:UTPC Vence Tennis Club
-ORG:UTPC Vence Tennis Club
-ADR;TYPE=WORK:;;30 chemin de la plaine;;;;
-END:VCARD
+---
+layout: null
+permalink: /annuaire/75/contact.vcf
+---
+{%- if site.data.annuaire_statuts["75"].actif == true -%}{%- include annuaire-2026/75.vcf -%}{%- else -%}Contact indisponible / Contact unavailable{%- endif -%}

@@ -1,7 +1,5 @@
-BEGIN:VCARD
-VERSION:3.0
-N:;La touche exquise;;;
-FN:La touche exquise
-ORG:La touche exquise
-ADR;TYPE=WORK:;;119 route de valence;Vence;;;
-END:VCARD
+---
+layout: null
+permalink: /annuaire/45/contact.vcf
+---
+{%- if site.data.annuaire_statuts["45"].actif == true -%}{%- include annuaire-2026/45.vcf -%}{%- else -%}Contact indisponible / Contact unavailable{%- endif -%}

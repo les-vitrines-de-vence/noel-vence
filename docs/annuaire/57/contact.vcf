@@ -1,9 +1,5 @@
-BEGIN:VCARD
-VERSION:3.0
-N:;Fromagerie Au poivre d'Âne;;;
-FN:Fromagerie Au poivre d'Âne
-ORG:Fromagerie Au poivre d'Âne
-TEL;TYPE=WORK,VOICE:+33493580425
-ADR;TYPE=WORK:;;12 rue du Marché;;;;
-URL:https://www.instagram.com/FROMAGERIEAUPOIVREDANE/
-END:VCARD
+---
+layout: null
+permalink: /annuaire/57/contact.vcf
+---
+{%- if site.data.annuaire_statuts["57"].actif == true -%}{%- include annuaire-2026/57.vcf -%}{%- else -%}Contact indisponible / Contact unavailable{%- endif -%}

@@ -1,7 +1,5 @@
-BEGIN:VCARD
-VERSION:3.0
-N:;Léa Massage;;;
-FN:Léa Massage
-ORG:Léa Massage
-ADR;TYPE=WORK:;;23 avenue des Cigales;;;;
-END:VCARD
+---
+layout: null
+permalink: /annuaire/76/contact.vcf
+---
+{%- if site.data.annuaire_statuts["76"].actif == true -%}{%- include annuaire-2026/76.vcf -%}{%- else -%}Contact indisponible / Contact unavailable{%- endif -%}

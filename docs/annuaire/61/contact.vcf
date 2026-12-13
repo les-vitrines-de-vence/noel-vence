@@ -1,7 +1,5 @@
-BEGIN:VCARD
-VERSION:3.0
-N:;Latelier du printemps;;;
-FN:Latelier du printemps
-ORG:Latelier du printemps
-ADR;TYPE=WORK:;;25 av.Colonel Meyer;Vence;;;
-END:VCARD
+---
+layout: null
+permalink: /annuaire/61/contact.vcf
+---
+{%- if site.data.annuaire_statuts["61"].actif == true -%}{%- include annuaire-2026/61.vcf -%}{%- else -%}Contact indisponible / Contact unavailable{%- endif -%}

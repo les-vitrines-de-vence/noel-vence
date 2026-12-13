@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+N:;Hôtel SPA Cantemerle;;;
+FN:Hôtel SPA Cantemerle
+ORG:Hôtel SPA Cantemerle
+TEL;TYPE=WORK,VOICE:+33493580818
+EMAIL;TYPE=INTERNET,WORK:info@hotelcantemerle.com
+ADR;TYPE=WORK:;;258 chemin Cantemerle;Vence;;06140;
+URL:https://www.hotelcantemerle.com
+END:VCARD

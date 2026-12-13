@@ -1,0 +1,11 @@
+BEGIN:VCARD
+VERSION:3.0
+N:;Allianz;;;
+FN:Allianz
+ORG:Allianz
+TEL;TYPE=WORK,VOICE:+33493584141
+EMAIL;TYPE=INTERNET,WORK:charvolin.vence@allianz.fr
+ADR;TYPE=WORK:;;325 av.Rhin et Danube;Vence;;06140;
+URL:https://assurancevence.fr
+URL:https://www.facebook.com/Allianz.Vence
+END:VCARD

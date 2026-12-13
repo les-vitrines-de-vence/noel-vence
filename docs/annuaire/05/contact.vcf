@@ -1,8 +1,5 @@
-BEGIN:VCARD
-VERSION:3.0
-N:;Bijouterie l'or enzo;;;
-FN:Bijouterie l'or enzo
-ORG:Bijouterie l'or enzo
-TEL;TYPE=WORK,VOICE:+33493583614
-ADR;TYPE=WORK:;;9b ave de la resistance;;;;
-END:VCARD
+---
+layout: null
+permalink: /annuaire/05/contact.vcf
+---
+{%- if site.data.annuaire_statuts["05"].actif == true -%}{%- include annuaire-2026/05.vcf -%}{%- else -%}Contact indisponible / Contact unavailable{%- endif -%}

@@ -1,8 +1,5 @@
-BEGIN:VCARD
-VERSION:3.0
-N:;Casa Verde Le temps des saveurs;;;
-FN:Casa Verde Le temps des saveurs
-ORG:Casa Verde Le temps des saveurs
-TEL;TYPE=WORK,VOICE:+33493580582
-ADR;TYPE=WORK:;;2 rue du marché;;;;
-END:VCARD
+---
+layout: null
+permalink: /annuaire/17/contact.vcf
+---
+{%- if site.data.annuaire_statuts["17"].actif == true -%}{%- include annuaire-2026/17.vcf -%}{%- else -%}Contact indisponible / Contact unavailable{%- endif -%}

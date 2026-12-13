@@ -1,9 +1,5 @@
-BEGIN:VCARD
-VERSION:3.0
-N:;La Coquetterie Vençoise;;;
-FN:La Coquetterie Vençoise
-ORG:La Coquetterie Vençoise
-TEL;TYPE=WORK,VOICE:+33963632392
-EMAIL;TYPE=INTERNET,WORK:lacoquetterievencoise@gmail.com
-ADR;TYPE=WORK:;;38 ave marcellin maurel;Vence;;06140;
-END:VCARD
+---
+layout: null
+permalink: /annuaire/42/contact.vcf
+---
+{%- if site.data.annuaire_statuts["42"].actif == true -%}{%- include annuaire-2026/42.vcf -%}{%- else -%}Contact indisponible / Contact unavailable{%- endif -%}

@@ -1,7 +1,5 @@
-BEGIN:VCARD
-VERSION:3.0
-N:;Boutique caroline;;;
-FN:Boutique caroline
-ORG:Boutique caroline
-ADR;TYPE=WORK:;;42 ave marcellin maurel;;;;
-END:VCARD
+---
+layout: null
+permalink: /annuaire/46/contact.vcf
+---
+{%- if site.data.annuaire_statuts["46"].actif == true -%}{%- include annuaire-2026/46.vcf -%}{%- else -%}Contact indisponible / Contact unavailable{%- endif -%}

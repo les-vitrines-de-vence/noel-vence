@@ -1,11 +1,5 @@
-BEGIN:VCARD
-VERSION:3.0
-N:;Les mains d'or;;;
-FN:Les mains d'or
-ORG:Les mains d'or
-TEL;TYPE=WORK,VOICE:+33643579613
-EMAIL;TYPE=INTERNET,WORK:evaplutino@gmail.com
-ADR;TYPE=WORK:;;6 place du Peyra;Vence;;;
-URL:https://Evaplutinobijoux.fr
-URL:https://www.instagram.com/Lesmainsd.orvence/
-END:VCARD
+---
+layout: null
+permalink: /annuaire/82/contact.vcf
+---
+{%- if site.data.annuaire_statuts["82"].actif == true -%}{%- include annuaire-2026/82.vcf -%}{%- else -%}Contact indisponible / Contact unavailable{%- endif -%}

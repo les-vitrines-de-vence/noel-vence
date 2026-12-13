@@ -1,7 +1,5 @@
-BEGIN:VCARD
-VERSION:3.0
-N:;Le Ring;;;
-FN:Le Ring
-ORG:Le Ring
-ADR;TYPE=WORK:;;2b rue Ste Luce;Vence;;;
-END:VCARD
+---
+layout: null
+permalink: /annuaire/40/contact.vcf
+---
+{%- if site.data.annuaire_statuts["40"].actif == true -%}{%- include annuaire-2026/40.vcf -%}{%- else -%}Contact indisponible / Contact unavailable{%- endif -%}

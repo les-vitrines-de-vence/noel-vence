@@ -1,10 +1,5 @@
-BEGIN:VCARD
-VERSION:3.0
-N:;la poterie du peyra;;;
-FN:la poterie du peyra
-ORG:la poterie du peyra
-TEL;TYPE=WORK,VOICE:+33483934350
-EMAIL;TYPE=INTERNET,WORK:contact@peyravence.shop
-ADR;TYPE=WORK:;;8 place du Peyra;Vence;;06140;
-URL:https://peyravence.shop/
-END:VCARD
+---
+layout: null
+permalink: /annuaire/47/contact.vcf
+---
+{%- if site.data.annuaire_statuts["47"].actif == true -%}{%- include annuaire-2026/47.vcf -%}{%- else -%}Contact indisponible / Contact unavailable{%- endif -%}

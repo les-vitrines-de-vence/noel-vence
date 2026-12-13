@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+N:;UTILE;;;
+FN:UTILE
+ORG:UTILE
+TEL;TYPE=WORK,VOICE:+33493584444
+EMAIL;TYPE=INTERNET,WORK:utile.vence@systeme-u.fr
+ADR;TYPE=WORK:;;40 place du Grand Jardin;Vence;;06140;
+URL:http://magasins.utile-upf.fr
+END:VCARD

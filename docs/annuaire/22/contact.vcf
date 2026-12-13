@@ -1,11 +1,5 @@
-BEGIN:VCARD
-VERSION:3.0
-N:;LM Boutique;;;
-FN:LM Boutique
-ORG:LM Boutique
-TEL;TYPE=WORK,VOICE:+33489058376
-EMAIL;TYPE=INTERNET,WORK:lmboutiquevence@gmail.com
-ADR;TYPE=WORK:;;34 avenue Marcelin Maurel;Vence;;06140;
-URL:https://www.facebook.com/lmboutiquevence/
-URL:https://www.instagram.com/lmboutiquevence/
-END:VCARD
+---
+layout: null
+permalink: /annuaire/22/contact.vcf
+---
+{%- if site.data.annuaire_statuts["22"].actif == true -%}{%- include annuaire-2026/22.vcf -%}{%- else -%}Contact indisponible / Contact unavailable{%- endif -%}

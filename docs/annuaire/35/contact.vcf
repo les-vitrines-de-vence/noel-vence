@@ -1,7 +1,5 @@
-BEGIN:VCARD
-VERSION:3.0
-N:;Le Faubourg;;;
-FN:Le Faubourg
-ORG:Le Faubourg
-ADR;TYPE=WORK:;;marcellin maurel;Vence;;;
-END:VCARD
+---
+layout: null
+permalink: /annuaire/35/contact.vcf
+---
+{%- if site.data.annuaire_statuts["35"].actif == true -%}{%- include annuaire-2026/35.vcf -%}{%- else -%}Contact indisponible / Contact unavailable{%- endif -%}

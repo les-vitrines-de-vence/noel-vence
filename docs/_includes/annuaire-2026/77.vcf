@@ -1,0 +1,9 @@
+BEGIN:VCARD
+VERSION:3.0
+N:;Taverne St Véran;;;
+FN:Taverne St Véran
+ORG:Taverne St Véran
+TEL;TYPE=WORK,VOICE:+33493840098
+EMAIL;TYPE=INTERNET,WORK:passalboniceline@gmail.com
+ADR;TYPE=WORK:;;2 place surian;;;;
+END:VCARD

@@ -1,0 +1,9 @@
+BEGIN:VCARD
+VERSION:3.0
+N:;Viseeon vence;;;
+FN:Viseeon vence
+ORG:Viseeon vence
+TEL;TYPE=WORK,VOICE:+33493240215
+EMAIL;TYPE=INTERNET,WORK:remy.bebiano@viseeon.com
+ADR;TYPE=WORK:;;10 rue de l'hotel de ville;;;;
+END:VCARD

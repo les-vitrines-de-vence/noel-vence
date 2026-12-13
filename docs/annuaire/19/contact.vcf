@@ -1,8 +1,5 @@
-BEGIN:VCARD
-VERSION:3.0
-N:;Agnès Liborio Conseil;;;
-FN:Agnès Liborio Conseil
-ORG:Agnès Liborio Conseil
-TEL;TYPE=WORK,VOICE:+33493242204
-ADR;TYPE=WORK:;;2 ave marcellin maurel;Vence;;;
-END:VCARD
+---
+layout: null
+permalink: /annuaire/19/contact.vcf
+---
+{%- if site.data.annuaire_statuts["19"].actif == true -%}{%- include annuaire-2026/19.vcf -%}{%- else -%}Contact indisponible / Contact unavailable{%- endif -%}

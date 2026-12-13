@@ -1,7 +1,5 @@
-BEGIN:VCARD
-VERSION:3.0
-N:;Alengauche;;;
-FN:Alengauche
-ORG:Alengauche
-ADR;TYPE=WORK:;;198 chemin du Galinier;;;;
-END:VCARD
+---
+layout: null
+permalink: /annuaire/27/contact.vcf
+---
+{%- if site.data.annuaire_statuts["27"].actif == true -%}{%- include annuaire-2026/27.vcf -%}{%- else -%}Contact indisponible / Contact unavailable{%- endif -%}

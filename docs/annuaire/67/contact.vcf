@@ -1,7 +1,5 @@
-BEGIN:VCARD
-VERSION:3.0
-N:;Avelis Connect;;;
-FN:Avelis Connect
-ORG:Avelis Connect
-ADR;TYPE=WORK:;;21 pl.du grand jardin;Vence;;;
-END:VCARD
+---
+layout: null
+permalink: /annuaire/67/contact.vcf
+---
+{%- if site.data.annuaire_statuts["67"].actif == true -%}{%- include annuaire-2026/67.vcf -%}{%- else -%}Contact indisponible / Contact unavailable{%- endif -%}

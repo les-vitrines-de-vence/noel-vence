@@ -1,0 +1,9 @@
+BEGIN:VCARD
+VERSION:3.0
+N:;Le comptoir des saveurs;;;
+FN:Le comptoir des saveurs
+ORG:Le comptoir des saveurs
+TEL;TYPE=WORK,VOICE:+33617668026
+EMAIL;TYPE=INTERNET,WORK:amprimeur@outlook.fr
+ADR;TYPE=WORK:;;5-7 place du grand jardin;Vence;;06140;
+END:VCARD

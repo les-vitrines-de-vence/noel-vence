@@ -1,7 +1,5 @@
-BEGIN:VCARD
-VERSION:3.0
-N:;Le Clemenceau;;;
-FN:Le Clemenceau
-ORG:Le Clemenceau
-ADR;TYPE=WORK:;;22 place clemenceau;Vence;;06140;
-END:VCARD
+---
+layout: null
+permalink: /annuaire/54/contact.vcf
+---
+{%- if site.data.annuaire_statuts["54"].actif == true -%}{%- include annuaire-2026/54.vcf -%}{%- else -%}Contact indisponible / Contact unavailable{%- endif -%}

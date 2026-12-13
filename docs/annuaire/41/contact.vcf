@@ -1,7 +1,5 @@
-BEGIN:VCARD
-VERSION:3.0
-N:;Garden's coiffure;;;
-FN:Garden's coiffure
-ORG:Garden's coiffure
-ADR;TYPE=WORK:;;15 place du Grand Jardin;Vence;;06140;
-END:VCARD
+---
+layout: null
+permalink: /annuaire/41/contact.vcf
+---
+{%- if site.data.annuaire_statuts["41"].actif == true -%}{%- include annuaire-2026/41.vcf -%}{%- else -%}Contact indisponible / Contact unavailable{%- endif -%}

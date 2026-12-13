@@ -1,7 +1,5 @@
-BEGIN:VCARD
-VERSION:3.0
-N:;Serenity by Laloux;;;
-FN:Serenity by Laloux
-ORG:Serenity by Laloux
-ADR;TYPE=WORK:;;1 rue du marché;Vence;;06140;
-END:VCARD
+---
+layout: null
+permalink: /annuaire/39/contact.vcf
+---
+{%- if site.data.annuaire_statuts["39"].actif == true -%}{%- include annuaire-2026/39.vcf -%}{%- else -%}Contact indisponible / Contact unavailable{%- endif -%}

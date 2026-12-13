@@ -1,8 +1,5 @@
-BEGIN:VCARD
-VERSION:3.0
-N:;LMBV;;;
-FN:LMBV
-ORG:LMBV
-TEL;TYPE=WORK,VOICE:+33493240384
-ADR;TYPE=WORK:;;40 avenue marcellin maurel;Vence;;;
-END:VCARD
+---
+layout: null
+permalink: /annuaire/18/contact.vcf
+---
+{%- if site.data.annuaire_statuts["18"].actif == true -%}{%- include annuaire-2026/18.vcf -%}{%- else -%}Contact indisponible / Contact unavailable{%- endif -%}

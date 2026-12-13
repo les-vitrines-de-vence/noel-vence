@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+N:;La Galerie de la pierre;;;
+FN:La Galerie de la pierre
+ORG:La Galerie de la pierre
+TEL;TYPE=WORK,VOICE:+33983243741
+EMAIL;TYPE=INTERNET,WORK:galeriedelapierre@gmail.com
+ADR;TYPE=WORK:;;6 avenue Marcellin Maurel;Vence;;06140;
+URL:https://www.galeriedelapierre.fr
+END:VCARD
