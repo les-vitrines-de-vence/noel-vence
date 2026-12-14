@@ -1,4 +1,4 @@
 ---
 layout: null
 ---
-{%- if site.data.annuaire_statuts["11"].actif == true -%}{%- include annuaire-2026/11.html -%}{%- else -%}{%- include annuaire-2026/inactif.html -%}{%- endif -%}
+{%- if site.data.annuaire_statuts["11"].actif == true -%}{%- capture fiche -%}{%- include annuaire-2026/11.html -%}{%- endcapture -%}{{ fiche | replace: '</head>', '<script src="../barres.js" defer></script></head>' }}{%- else -%}{%- include annuaire-2026/inactif.html -%}{%- endif -%}
